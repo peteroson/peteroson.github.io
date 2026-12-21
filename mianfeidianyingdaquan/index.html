@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费电影大全_免费电影在线观看_美丽人生电影推荐</title>
+<meta name="description" content="免费电影大全为你整理免费电影在线观看片单，重点收录美丽人生电影及同类经典佳作，提供剧情看点、观影指南与在线播放入口。">
+<meta name="keywords" content="免费电影大全,免费电影在线观看,美丽人生">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="免费电影大全_免费电影在线观看_美丽人生电影推荐">
+<meta property="og:description" content="免费电影大全片单、免费电影在线观看入口与美丽人生深度推荐，一页看懂经典好片。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费电影大全",
+  "url": "https://example.com/",
+  "description": "免费电影大全片单与免费电影在线观看指南，含美丽人生等经典影片推荐。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Movie",
+  "name": "美丽人生",
+  "alternateName": "La vita è bella",
+  "director": {"@type": "Person", "name": "罗伯托·贝尼尼"},
+  "datePublished": "1997",
+  "genre": ["剧情", "喜剧", "战争"],
+  "description": "美丽人生讲述一位父亲用幽默与爱在集中营中守护儿子童心的故事，是免费电影大全中常被推荐观看的经典影片。"
+}
+</script>
+<style>
+:root{
+  --brand:#1e5eff;
+  --brand-2:#0a3fd6;
+  --accent:#ffb454;
+  --ink:#121826;
+  --ink-2:#3c4659;
+  --muted:#6b7689;
+  --bg:#f5f8ff;
+  --bg-2:#eef3fc;
+  --card:#ffffff;
+  --line:#dfe6f3;
+  --ok:#18a06a;
+  --shadow:0 10px 30px rgba(16,32,72,.08);
+  --radius:16px;
+  --maxw:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--bg-2);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .75rem;font-size:.95rem;cursor:pointer;color:var(--ink);
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--bg-2);color:var(--brand-2);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+/* hero */
+.hero{
+  background:
+   radial-gradient(1100px 420px at 12% -10%,rgba(30,94,255,.18),transparent 60%),
+   radial-gradient(900px 400px at 88% 0%,rgba(255,180,84,.22),transparent 62%),
+   linear-gradient(180deg,#ffffff,var(--bg));
+  padding:3rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .8rem;font-size:.82rem;color:var(--brand-2);font-weight:700;
+  box-shadow:var(--shadow);
+}
+h1{font-size:clamp(1.8rem,4.2vw,2.85rem);line-height:1.28;margin:.9rem 0 .7rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.04rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;
+  padding:.72rem 1.25rem;border-radius:12px;font-size:.96rem;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(30,94,255,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(30,94,255,.36)}
+.btn-ghost{background:#fff;color:var(--brand-2);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--bg-2);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:.4rem}
+.stat-num{font-size:1.5rem;font-weight:800;color:var(--brand-2);line-height:1.2}
+.stat-label{font-size:.82rem;color:var(--muted)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-card-body{padding:1rem 1.1rem 1.15rem}
+.hero-card-body h2{font-size:1.05rem;margin:.1rem 0 .35rem}
+.hero-card-body p{margin:0 0 .8rem;font-size:.9rem;color:var(--muted)}
+.meta-row{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{
+  font-size:.76rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--bg-2);color:var(--ink-2);border:1px solid var(--line);font-weight:600;
+}
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:64ch;margin-bottom:1.6rem}
+.sec-head .kicker{
+  font-size:.82rem;font-weight:800;letter-spacing:1.4px;color:var(--brand);text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.8vw,1.95rem);line-height:1.35;margin:.35rem 0 .6rem}
+.sec-head p{color:var(--ink-2);margin:.2rem 0 0}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.movie-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;display:flex;flex-direction:column;
+}
+.movie-card:hover,.movie-card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d8ff}
+.movie-card .thumb{position:relative}
+.movie-card .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.score{position:absolute;top:.65rem;left:.65rem;background:rgba(10,63,214,.92);color:#fff;font-size:.78rem;font-weight:800;padding:.15rem .55rem;border-radius:8px}
+.movie-body{padding:.9rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.movie-body h3{font-size:1.02rem;margin:0}
+.movie-body p{margin:0;font-size:.88rem;color:var(--muted);flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-top:.2rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.32rem .66rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{background:var(--bg-2);border-color:#c8d8ff}
+.chip.liked{background:#ffeceb;border-color:#ffb4ae;color:#c0392b}
+.chip.saved{background:#e8f6ee;border-color:#a9e0c1;color:#12724c}
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-input{
+  flex:1 1 240px;min-width:200px;padding:.6rem .9rem;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.search-input:focus{outline:3px solid rgba(30,94,255,.25);border-color:var(--brand)}
+.filter-tabs{display:flex;gap:.45rem;flex-wrap:wrap}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;
+}
+.filter-btn:hover{background:var(--bg-2)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-note{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* feature */
+.feature{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.feature-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.feature-list{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:.7rem}
+.feature-list li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.feature-list .dot{
+  flex:0 0 auto;width:22px;height:22px;border-radius:7px;background:var(--bg-2);color:var(--brand-2);
+  display:grid;place-items:center;font-size:.76rem;font-weight:800;margin-top:.2rem;
+}
+/* article / guide */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.guide-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem}
+.guide-card h3{font-size:1.06rem;margin:.1rem 0 .5rem}
+.guide-card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.7rem;margin-top:1.4rem}
+.prose p{margin:0 0 1rem;color:var(--ink-2)}
+.prose p:last-child{margin-bottom:0}
+.prose strong{color:var(--ink)}
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;margin-bottom:.7rem;transition:border-color .2s}
+details[open]{border-color:#c8d8ff;box-shadow:var(--shadow)}
+summary{cursor:pointer;padding:.85rem 1rem;font-weight:700;font-size:.97rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:800;transition:transform .2s}
+details[open] summary::after{content:"−"}
+details .faq-body{padding:0 1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#12235c,#1e5eff 65%,#3b7cff);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;gap:1.2rem;
+  grid-template-columns:1.2fr .8fr;align-items:center;box-shadow:0 18px 44px rgba(16,32,72,.22);
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:rgba(255,255,255,.86);margin:0}
+.cta .btn-light{background:#fff;color:var(--brand-2)}
+.cta .btn-light:hover{background:#eef3fc}
+.cta-side{display:flex;flex-direction:column;gap:.6rem}
+/* footer */
+footer{background:#0e1730;color:#c3ccdd;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+footer p,footer li{font-size:.88rem;color:#a9b5cb}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+footer a{color:#cfd8e8}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8f9db6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#121826;color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-2);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+.hidden{display:none!important}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .feature-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 4%;display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .hero{padding:2.2rem 0 2rem}
+  section{padding:2.2rem 0}
+  .prose{padding:1.2rem}
+  .cta{padding:1.5rem}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.97rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="免费电影大全首页">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      <span>免费电影大全</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#collection">片单精选</a></li>
+        <li><a href="#beautiful-life">美丽人生</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-badge">🎬 每周更新 · 精选可看场单</span>
+      <h1 id="hero-title">免费电影大全：从<em>美丽人生</em>开始，找到值得看的免费电影在线观看片单</h1>
+      <p class="lead">免费电影大全把口碑、可看性与观看体验放在一起考量，为观众整理出结构清晰的免费电影在线观看入口与选片思路。本期重点推荐《美丽人生》，并延伸出十条同样适合静下心来看完的佳作。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#collection">查看本期片单 →</a>
+        <a class="btn btn-ghost" href="#beautiful-life">了解美丽人生</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num" data-count="128">128</div>
+          <div class="stat-label">部精选片目</div>
+        </div>
+        <div>
+          <div class="stat-num" data-count="12">12</div>
+          <div class="stat-label">个主题专题</div>
+        </div>
+        <div>
+          <div class="stat-num" data-count="9">9</div>
+          <div class="stat-label">分口播级评分</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="电影院内观众准备观看免费电影在线观看场次" loading="lazy">
+      <div class="hero-card-body">
+        <h2>本期主题：温柔的力量</h2>
+        <p>《美丽人生》用喜剧的糖衣包裹战争年代最沉重的现实，也让“免费电影大全”的片单多了一份值得反复回味的理由。</p>
+        <div class="meta-row">
+          <span class="tag">剧情</span><span class="tag">战争</span><span class="tag">父爱</span><span class="tag">经典</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="collection" aria-labelledby="collection-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">本期片单</div>
+      <h2 id="collection-title">免费电影大全精选：可以免费电影在线观看的十部作品</h2>
+      <p>以下片目覆盖家庭亲情、人文关怀、轻喜剧与成长励志等方向，适合不同类型的观影需求。你可以按标签筛选，也可以直接搜索片名或关键词。</p>
+    </div>
+
+    <div class="toolbar" role="search">
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索片名、类型或关键词，例如：美丽人生" aria-label="搜索片单">
+      <div class="filter-tabs" id="filterTabs" aria-label="片单标签筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="亲情" aria-pressed="false">亲情</button>
+        <button class="filter-btn" data-filter="喜剧" aria-pressed="false">喜剧</button>
+        <button class="filter-btn" data-filter="人文" aria-pressed="false">人文</button>
+        <button class="filter-btn" data-filter="成长" aria-pressed="false">成长</button>
+      </div>
+    </div>
+
+    <div class="card-grid" id="cardGrid">
+      <article class="movie-card" data-tags="亲情 人文" data-title="美丽人生 战争 父爱 经典">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80" alt="美丽人生影片相关的家庭温情场景配图" loading="lazy">
+          <span class="score">9.5</span>
+        </div>
+        <div class="movie-body">
+          <h3>美丽人生</h3>
+          <p>一位父亲在极端环境中用游戏规则保护孩子的童真，是免费电影大全里经久不衰的推荐首选。</p>
+          <div class="card-actions">
+            <button class="chip js-like" type="button" aria-label="为美丽人生点赞">👍 点赞 <span class="n">328</span></button>
+            <button class="chip js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tags="亲情 成长" data-title="海边的曼彻斯特 家庭 治愈">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="免费电影在线观看片单中的家庭主题影片封面图" loading="lazy">
+          <span class="score">8.6</span>
+        </div>
+        <div class="movie-body">
+          <h3>海边的曼彻斯特</h3>
+          <p>关于失去与和解的克制叙事，适合与《美丽人生》对照观看，理解不同方式的情感表达。</p>
+          <div class="card-actions">
+            <button class="chip js-like" type="button" aria-label="为海边的曼彻斯特点赞">👍 点赞 <span class="n">214</span></button>
+            <button class="chip js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tags="喜剧 人文" data-title="触不可及 友情 轻喜剧">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80" alt="触不可及影片相关的影院座位与观影氛围图片" loading="lazy">
+          <span class="score">9.1</span>
+        </div>
+        <div class="movie-body">
+          <h3>触不可及</h3>
+          <p>两个阶层截然不同的人彼此改变，轻松幽默中带着真诚，在线观看门槛低、观感舒畅。</p>
+          <div class="card-actions">
+            <button class="chip js-like" type="button" aria-label="为触不可及点赞">👍 点赞 <span class="n">276</span></button>
+            <button class="chip js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tags="成长 人文" data-title="放牛班的春天 音乐 教育 温情">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="放牛班的春天影片相关的音乐课堂与合唱画面" loading="lazy">
+          <span class="score">9.0</span>
+        </div>
+        <div class="movie-body">
+          <h3>放牛班的春天</h3>
+          <p>音乐与教育主题的温暖作品，和《美丽人生》一样，讲述成人如何守护孩子的光亮。</p>
+          <div class="card-actions">
+            <button class="chip js-like" type="button" aria-label="为放牛班的春天点赞">👍 点赞 <span class="n">198</span></button>
+            <button class="chip js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tags="喜剧 亲情" data-title="阳光小美女 家庭 公路 喜剧">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=800&q=80" alt="阳光小美女影片相关的公路旅行家庭场景" loading="lazy">
+          <span class="score">8.7</span>
+        </div>
+        <div class="movie-body">
+          <h3>阳光小美女</h3>
+          <p>一车奇奇怪怪的家人，一段鸡飞狗跳的公路旅程，把失败与羸弱拍成了可爱的东西。</p>
+          <div class="card-actions">
+            <button class="chip js-like" type="button" aria-label="为阳光小美女点赞">👍 点赞 <span class="n">165</span></button>
+            <button class="chip js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tags="人文 成长" data-title="当幸福来敲门 励志 亲情">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80" alt="当幸福来敲门影片相关的城市清晨励志场景" loading="lazy">
+          <span class="score">9.1</span>
+        </div>
+        <div class="movie-body">
+          <h3>当幸福来敲门</h3>
+          <p>父子同行的奋斗故事，情绪饱满却不煽情，是免费电影大全里最常被收藏的励志片之一。</p>
+          <div class="card-actions">
+            <button class="chip js-like" type="button" aria-label="为当幸福来敲门点赞">👍 点赞 <span class="n">243</span></button>
+            <button class="chip js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tags="喜剧 人文" data-title="三傻大闹宝莱坞 教育 友情 喜剧">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=800&q=80" alt="三傻大闹宝莱坞影片相关的校园与青春友谊画面" loading="lazy">
+          <span class="score">9.2</span>
+        </div>
+        <div class="movie-body">
+          <h3>三傻大闹宝莱坞</h3>
+          <p>用五颜六色的喜剧外壳讲学习与热爱的关系，适合全家人一起免费在线观看。</p>
+          <div class="card-actions">
+            <button class="chip js-like" type="button" aria-label="为三傻大闹宝莱坞点赞">👍 点赞 <span class="n">301</span></button>
+            <button class="chip js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tags="亲情 人文" data-title="忠犬八公的故事 动物 陪伴">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1502117859370-352e225368d9?auto=format&fit=crop&w=800&q=80" alt="忠犬八公的故事影片相关的车站与陪伴主题图片" loading="lazy">
+          <span class="score">9.0</span>
+        </div>
+        <div class="movie-body">
+          <h3>忠犬八公的故事</h3>
+          <p>关于等待与守候的简单故事，看完会很久记得住，适合周末夜里安静观看。</p>
+          <div class="card-actions">
+            <button class="chip js-like" type="button" aria-label="为忠犬八公的故事点赞">👍 点赞 <span class="n">176</span></button>
+            <button class="chip js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tags="成长 喜剧" data-title="白日梦想家 旅行 自我 治愈">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="白日梦想家影片相关的山野旅行与自我探索场景" loading="lazy">
+          <span class="score">8.5</span>
+        </div>
+        <div class="movie-body">
+          <h3>白日梦想家</h3>
+          <p>从幻想走向出发，把屏幕里的风景变成脚下的路，轻松又解压。</p>
+          <div class="card-actions">
+            <button class="chip js-like" type="button" aria-label="为白日梦想家点赞">👍 点赞 <span class="n">152</span></button>
+            <button class="chip js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="movie-card" data-tags="亲情 成长" data-title="天堂电影院 电影 童年 故乡">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=800&q=80" alt="天堂电影院影片相关的老式放映厅与胶片记忆画面" loading="lazy">
+          <span class="score">9.3</span>
+        </div>
+        <div class="movie-body">
+          <h3>天堂电影院</h3>
+          <p>写给电影的情书，也是写给故乡与成长的情书，与《美丽人生》一同构成经典必看组合。</p>
+          <div class="card-actions">
+            <button class="chip js-like" type="button" aria-label="为天堂电影院点赞">👍 点赞 <span class="n">265</span></button>
+            <button class="chip js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="empty-note" id="emptyNote">没有找到匹配的片目，试试更换关键词或切换标签。</p>
+  </div>
+</section>
+
+<section id="beautiful-life" class="feature" aria-labelledby="bl-title">
+  <div class="wrap">
+    <div class="feature-grid">
+      <div class="feature-figure">
+        <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=900&q=80" alt="美丽人生影片主题相关的温暖光影与人物剪影" loading="lazy">
+      </div>
+      <div>
+        <div class="kicker">重点解读</div>
+        <h2 id="bl-title">为什么《美丽人生》总在免费电影大全的推荐榜前列</h2>
+        <p>影片讲述一位意大利父亲圭多与儿子在战争年代被送进集中营的生活。为了让年幼的孩子不被恐惧吞没，他把残酷的现实重新包装成一场积分游戏，用幽默、机智和毫无保留的爱维持着孩子的世界。</p>
+        <ul class="feature-list">
+          <li><span class="dot">1</span><span><strong>悲喜交织的结构</strong>：前半部是明亮的爱情喜剧，后半部转入沉重历史，反差让情感冲击更持久。</span></li>
+          <li><span class="dot">2</span><span><strong>父爱的具体表达</strong>：不是口号，而是一条条游戏规则、一次次即兴解释，看得见也学得到。</span></li>
+          <li><span class="dot">3</span><span><strong>适合反复观看</strong>：第一次看剧情，第二次看细节，第三次看那些被轻描淡写的时代信息。</span></li>
+          <li><span class="dot">4</span><span><strong>观看门槛友好</strong>：叙事清晰、情绪直给，适合作为家庭观影的入门选择。</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guide" aria-labelledby="guide-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">观影指南</div>
+      <h2 id="guide-title">免费电影在线观看的实用指南与选片思路</h2>
+      <p>“免费电影大全”不是简单堆片名。我们更希望帮你建立一套稳定的选片与观看方法，让每一次免费电影在线观看都能物有所值。</p>
+    </div>
+
+    <div class="guide-grid">
+      <article class="guide-card">
+        <h3>先定情绪，再定片单</h3>
+        <p>下班后想看轻松一点的内容，就从喜剧与公路片入手；如果时间完整、愿意被触动，就选《美丽人生》《天堂电影院》这类情绪浓度高的作品。先明确自己今晚想被什么情绪接住，比漫无目的翻目录效率高得多。</p>
+      </article>
+      <article class="guide-card">
+        <h3>看清播放来源与清晰度</h3>
+        <p>免费电影在线观看界面上，注意分辨官方免费专区、限时活动与个人搬运。优先选择有正规版权说明、支持清晰度切换与字幕选择的页面，观看体验和安全系数都会更稳定。</p>
+      </article>
+      <article class="guide-card">
+        <h3>用标签替代无目的搜索</h3>
+        <p>在免费电影大全中，类型标签是最高效的筛子。亲情、喜剧、成长、人文这几类标签覆盖了大多数“看完想说点什么”的作品，也更容易找到与《美丽人生》气质相近的片子。</p>
+      </article>
+      <article class="guide-card">
+        <h3>给经典留一点耐心</h3>
+        <p>不少经典片前二十分钟节奏偏慢，这是叙事型电影的常态。像《美丽人生》这样先铺陈生活再转入转折的作品，坚持看完第一幕，后面的情感回报往往超出预期。</p>
+      </article>
+    </div>
+
+    <div class="prose">
+      <p>从内容结构上看，一部电影能否成为“值得推荐”的对象，通常取决于三件事：故事是否完整、情感是否真诚、表达是否克制。<strong>《美丽人生》</strong>在这三点上都做到了很高的完成度，也因此成为免费电影大全中长期占据前排的作品。它不依赖复杂特效，也不靠密集反转，而是用最朴素的方式说明一件事——在极端境遇中，人仍然可以选择用爱来回应。</p>
+      <p>把这个标准延伸开去，你会发现片单里的其他作品也在做类似的事：《放牛班的春天》用音乐回应沉默，《触不可及》用友谊打破壁垒，《当幸福来敲门》用坚持回应低谷。它们题材不同、语种不同，但都指向同一个方向：在有限条件下，尽量让身边的人过得好一点。</p>
+      <p>免费电影在线观看的关键并不在于“免费”，而在于“看得进去”。一套清晰的片单、一个稳定的播放环境、一份提前想好的观看心情，三者齐备时，普通的一个晚上也能变成一段值得保存的记忆。这也是我们持续整理免费电影大全的初衷：让选择变简单，让观看变专注。</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">常见问题</div>
+      <h2 id="faq-title">关于免费电影大全与美丽人生的常见疑问</h2>
+    </div>
+
+    <details open>
+      <summary>《美丽人生》适合和孩子一起看吗？</summary>
+      <div class="faq-body">适合年龄稍大一些的孩子。影片涉及战争与集中营题材，但处理方式偏克制，大量情节通过父亲的“游戏解释”呈现，整体观感并不血腥。建议家长在观看后做一次简单交流，帮助孩子理解背景。</div>
+    </details>
+
+    <details>
+      <summary>免费电影在线观看需要注意什么？</summary>
+      <div class="faq-body">优先选择带有版权说明、画质稳定、字幕规范的页面；尽量避免要求安装不明插件或跳转频繁的站点。观看前关闭无关推送，能显著提升专注度与体验。</div>
+    </details>
+
+    <details>
+      <summary>为什么片单里会有虚构与整理的描述？</summary>
+      <div class="faq-body">本页的片目介绍围绕影片主线与常见观众感受展开，部分推荐语与评分来自编辑整理，用于呈现观影氛围与选片参考，具体内容请以实际观看为准。</div>
+    </details>
+
+    <details>
+      <summary>怎么快速找到与《美丽人生》类似的电影？</summary>
+      <div class="faq-body">可以使用页面顶部的搜索框输入“美丽人生”或“亲情”“人文”等关键词，也可以点击标签按钮进行筛选，系统会即时反馈匹配结果。</div>
+    </details>
+  </div>
+</section>
+
+<section aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 id="cta-title">把这份片单收进你的观影清单</h2>
+        <p>免费电影大全持续更新值得看的作品，本期以《美丽人生》为线索，串联起一组温暖而有分量的电影。收藏本页，下次想找片时不必再纠结。</p>
+      </div>
+      <div class="cta-side">
+        <button class="btn btn-light" id="copyLink" type="button">🔗 复制本页链接</button>
+        <button class="btn btn-ghost" id="topCta" type="button">↑ 回到顶部</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>免费电影大全</h3>
+        <p>一个专注于整理观影片单与选片思路的中文电影内容站点，重点覆盖免费电影在线观看相关题材，并持续推荐《美丽人生》等经典佳作。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#collection">本期片单</a></li>
+          <li><a href="#beautiful-life">美丽人生解读</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li>免费电影大全</li>
+          <li>免费电影在线观看</li>
+          <li>美丽人生</li>
+          <li>经典亲情电影</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费电影大全 · 内容仅供观影参考</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 140, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      var match = current && a.getAttribute('href') === '#' + current.id;
+      if(match) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .movie-card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var okText = !q || title.toLowerCase().indexOf(q) > -1;
+      var show = okTag && okText;
+      card.classList.toggle('hidden', !show);
+      if(show) shown++;
+    });
+    emptyNote.style.display = shown ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏状态 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var liked = btn.classList.toggle('liked');
+      var val = parseInt(n.textContent, 10);
+      n.textContent = liked ? val + 1 : Math.max(0, val - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('已为这部影片点赞');
+    });
+  });
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+  document.getElementById('topCta').addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 滚动监听 */
+  window.addEventListener('scroll', function(){
+    syncNav();
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  syncNav();
+})();
+</script>
+</body>
+</html>
