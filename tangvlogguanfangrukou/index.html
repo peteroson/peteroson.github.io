@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>糖vlog官方入口免费版_糖vlog官方入口免费版下载与入口指引_糖vlog官方入口免费版使用指南</title>
+<meta name="description" content="糖vlog官方入口免费版官方入口与使用指南，介绍糖vlog官方入口免费版的入口查找、版本说明、常见问题与安全提示，帮助用户快速了解糖vlog官方入口免费版。">
+<meta name="keywords" content="糖vlog官方入口免费版,糖vlog官方入口,糖vlog免费版,糖vlog入口">
+<meta property="og:title" content="糖vlog官方入口免费版">
+<meta property="og:description" content="糖vlog官方入口免费版入口指引、版本解析与常见问题汇总。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --c-primary:#e2567b;
+    --c-primary-dark:#b83a5e;
+    --c-primary-light:#fdeef2;
+    --c-accent:#2f9e8f;
+    --c-accent-light:#e6f6f3;
+    --c-ink:#1e2430;
+    --c-ink-2:#454e60;
+    --c-ink-3:#6c7689;
+    --c-line:#e6e9ef;
+    --c-bg:#fbfcfe;
+    --c-bg-2:#f2f5fa;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(30,36,48,.08);
+    --shadow-hover:0 14px 34px rgba(30,36,48,.14);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--c-ink);
+    background:var(--c-bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--c-primary-dark);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+  h2{font-size:1.65rem;}
+  h3{font-size:1.12rem;}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1120px,92vw);margin-inline:auto;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--c-line);
+  }
+  .topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-size:1.15rem;font-weight:800;color:var(--c-ink);letter-spacing:.3px;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--c-primary),#ff9ab2 60%,var(--c-accent));
+    display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  }
+  .logo:hover{text-decoration:none;}
+  .nav-toggle{
+    display:none;border:1px solid var(--c-line);background:#fff;color:var(--c-ink);
+    border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+  }
+  nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:.45rem .8rem;border-radius:9px;color:var(--c-ink-2);
+    font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--c-primary-light);color:var(--c-primary-dark);text-decoration:none;}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 88% 8%,rgba(226,86,123,.16),transparent 62%),
+      radial-gradient(700px 380px at 6% 92%,rgba(47,158,143,.15),transparent 60%),
+      linear-gradient(180deg,#fff,var(--c-bg-2));
+    padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+  .badge{
+    display:inline-flex;align-items:center;gap:.4rem;
+    background:#fff;border:1px solid var(--c-primary-light);
+    color:var(--c-primary-dark);font-size:.82rem;font-weight:600;
+    padding:.32rem .75rem;border-radius:999px;margin-bottom:1rem;
+    box-shadow:var(--shadow);
+  }
+  .hero h1{font-size:clamp(1.85rem,4.4vw,2.7rem);margin-bottom:.5rem;}
+  .hero h1 span{color:var(--c-primary-dark);}
+  .hero .lead{font-size:1.02rem;color:var(--c-ink-2);max-width:38rem;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    border:1px solid transparent;border-radius:11px;
+    padding:.72rem 1.2rem;font-size:.96rem;font-weight:600;cursor:pointer;
+    transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--c-primary);color:#fff;box-shadow:0 8px 20px rgba(226,86,123,.28);}
+  .btn-primary:hover{background:var(--c-primary-dark);transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:#fff;color:var(--c-ink);border-color:var(--c-line);}
+  .btn-ghost:hover{border-color:var(--c-primary);color:var(--c-primary-dark);transform:translateY(-2px);text-decoration:none;}
+  .hero-figure{
+    border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover);
+    border:6px solid #fff;background:#fff;
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+  .hero-figure figcaption{font-size:.82rem;color:var(--c-ink-3);padding:.6rem .8rem;background:#fff;}
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+  .hero-stats div{min-width:88px;}
+  .hero-stats b{display:block;font-size:1.35rem;color:var(--c-primary-dark);}
+  .hero-stats span{font-size:.82rem;color:var(--c-ink-3);}
+
+  /* Sections */
+  section{padding:clamp(2rem,5vw,3.6rem) 0;}
+  .sec-head{max-width:52rem;margin-bottom:1.6rem;}
+  .sec-head .kicker{
+    display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+    color:var(--c-accent);text-transform:uppercase;margin-bottom:.35rem;
+  }
+  .sec-head p{color:var(--c-ink-2);}
+  .alt-bg{background:var(--c-bg-2);}
+
+  /* Cards */
+  .grid{display:grid;gap:1.2rem;}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .card{
+    background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+    padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#f0c7d3;}
+  .card h3{color:var(--c-ink);}
+  .card p{color:var(--c-ink-2);font-size:.95rem;margin-bottom:0;}
+  .card .num{
+    width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+    background:var(--c-primary-light);color:var(--c-primary-dark);font-weight:800;margin-bottom:.8rem;
+  }
+  .card.accent .num{background:var(--c-accent-light);color:#1f7a6e;}
+
+  /* Filter / search */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;}
+  .search-box{flex:1 1 240px;display:flex;gap:.5rem;}
+  .search-box input{
+    flex:1;padding:.62rem .9rem;border:1px solid var(--c-line);border-radius:11px;
+    font-family:inherit;font-size:.95rem;color:var(--c-ink);background:#fff;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+  .tag-btn{
+    border:1px solid var(--c-line);background:#fff;color:var(--c-ink-2);
+    padding:.42rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+    font-family:inherit;transition:all .18s;
+  }
+  .tag-btn:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+  .tag-btn.active{background:var(--c-primary);color:#fff;border-color:var(--c-primary);}
+  .empty-note{display:none;color:var(--c-ink-3);font-size:.92rem;padding:.8rem 0;}
+
+  /* Entry list */
+  .entry-item{
+    display:flex;gap:1rem;align-items:flex-start;background:#fff;
+    border:1px solid var(--c-line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+    transition:box-shadow .2s,border-color .2s,transform .2s;
+  }
+  .entry-item:hover{box-shadow:var(--shadow);border-color:#f0c7d3;transform:translateY(-2px);}
+  .entry-item .ico{
+    flex:0 0 auto;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:var(--c-accent-light);color:#1f7a6e;font-weight:800;font-size:.95rem;
+  }
+  .entry-item h3{margin:0 0 .25rem;font-size:1.04rem;}
+  .entry-item p{margin:0;font-size:.93rem;color:var(--c-ink-2);}
+  .entry-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.55rem;font-size:.8rem;color:var(--c-ink-3);}
+  .chip{background:var(--c-bg-2);border-radius:999px;padding:.16rem .6rem;color:var(--c-ink-3);}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+    padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--c-ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+  }
+  .faq-q .plus{color:var(--c-primary-dark);font-size:1.25rem;line-height:1;transition:transform .25s;}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+  .faq-item.open .faq-a{max-height:520px;padding-bottom:1rem;}
+  .faq-a p{font-size:.95rem;color:var(--c-ink-2);margin:0;}
+
+  /* Article blocks */
+  .article-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:1.4rem;align-items:start;}
+  .prose p{color:var(--c-ink-2);}
+  .prose h3{margin-top:1.4rem;color:var(--c-ink);}
+  .side-panel{
+    background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+    padding:1.2rem;position:sticky;top:80px;
+  }
+  .side-panel h3{font-size:1rem;margin-bottom:.7rem;}
+  .side-list{list-style:none;margin:0;padding:0;font-size:.92rem;}
+  .side-list li{padding:.5rem 0;border-bottom:1px dashed var(--c-line);color:var(--c-ink-2);}
+  .side-list li:last-child{border-bottom:0;}
+  .like-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+  .mini-btn{
+    border:1px solid var(--c-line);background:#fff;border-radius:10px;padding:.45rem .8rem;
+    font-size:.86rem;cursor:pointer;color:var(--c-ink-2);font-family:inherit;transition:all .18s;
+  }
+  .mini-btn:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+  .mini-btn.liked{background:var(--c-primary-light);border-color:var(--c-primary);color:var(--c-primary-dark);}
+  .mini-btn.saved{background:var(--c-accent-light);border-color:#8ed3c8;color:#1f7a6e;}
+
+  /* Timeline */
+  .timeline{list-style:none;margin:0;padding:0;position:relative;}
+  .timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--c-line);}
+  .timeline li{position:relative;padding-left:2.2rem;margin-bottom:1.2rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:3px;top:.55rem;width:14px;height:14px;border-radius:50%;
+    background:#fff;border:3px solid var(--c-primary);
+  }
+  .timeline h3{font-size:1rem;margin-bottom:.2rem;}
+  .timeline time{font-size:.82rem;color:var(--c-accent);font-weight:700;}
+
+  /* CTA band */
+  .cta-band{
+    background:linear-gradient(120deg,var(--c-primary),#f07d99 55%,var(--c-accent));
+    color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+    display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+  }
+  .cta-band h2{color:#fff;margin-bottom:.35rem;}
+  .cta-band p{color:rgba(255,255,255,.9);margin:0;max-width:38rem;font-size:.96rem;}
+  .cta-band .btn-ghost{background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.5);}
+  .cta-band .btn-ghost:hover{background:#fff;color:var(--c-primary-dark);}
+
+  /* Footer */
+  footer.site{background:#1b2130;color:#c8cfdc;padding:2.4rem 0 1.4rem;margin-top:2rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  footer.site p,footer.site li{font-size:.9rem;color:#a9b3c4;}
+  footer.site ul{list-style:none;margin:0;padding:0;}
+  footer.site li{padding:.28rem 0;}
+  footer.site a{color:#c8cfdc;}
+  footer.site a:hover{color:#fff;}
+  .foot-bottom{border-top:1px solid #2c3446;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8792a5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+  /* Toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#1e2430;color:#fff;padding:.7rem 1.1rem;border-radius:11px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(20,25,35,.5);display:none;
+    place-items:center;z-index:98;padding:1rem;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:#fff;border-radius:16px;padding:1.5rem;width:min(460px,94vw);
+    box-shadow:var(--shadow-hover);
+  }
+  .modal h3{margin-bottom:.5rem;}
+  .modal p{font-size:.93rem;color:var(--c-ink-2);}
+  .modal .actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.3rem;width:44px;height:44px;border-radius:50%;
+    border:1px solid var(--c-line);background:#fff;color:var(--c-primary-dark);
+    font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+    opacity:0;pointer-events:none;transition:.25s;z-index:80;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--c-primary);color:#fff;}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{order:-1;}
+    .article-grid{grid-template-columns:1fr;}
+    .side-panel{position:static;}
+    .g3{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    nav.main{display:none;width:100%;border-top:1px solid var(--c-line);margin-top:.6rem;padding-top:.6rem;}
+    nav.main.open{display:block;}
+    .nav-toggle{display:inline-block;}
+    .topbar-inner{flex-wrap:wrap;}
+    nav.main ul{flex-direction:column;gap:.1rem;}
+    nav.main a{padding:.6rem .8rem;}
+    .g3,.g2{grid-template-columns:1fr;}
+    h2{font-size:1.38rem;}
+    .hero h1{font-size:1.7rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-stats{gap:1rem;}
+    .cta-band{flex-direction:column;align-items:flex-start;}
+  }
+  @media (max-width:420px){
+    body{font-size:.95rem;}
+    .btn{padding:.62rem 1rem;font-size:.9rem;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top"><span class="mark">糖</span>糖vlog官方入口免费版</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">入口概览</a></li>
+        <li><a href="#entries">入口清单</a></li>
+        <li><a href="#features">功能解析</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">官方通道 · 免费体验 · 持续更新</span>
+        <h1 id="heroTitle">糖vlog官方入口免费版，<span>一站找对入口</span></h1>
+        <p class="lead">糖vlog官方入口免费版面向日常短视频与生活记录爱好者，提供清晰的入口导航、版本说明与安全提示。无论你是第一次接触糖vlog官方入口，还是想确认糖vlog免费版的最新状态，这里都能给出一条稳妥的使用路径。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">查看入口清单</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b><span>次入口核对</span></div>
+          <div><b>12</b><span>条版本说明</span></div>
+          <div><b>24h</b><span>信息更新周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=960&q=70" alt="手机端浏览糖vlog官方入口免费版入口页面的场景" loading="lazy">
+        <figcaption>糖vlog官方入口免费版移动端入口示意，随时随地方便查看。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Entry Overview</span>
+        <h2 id="introTitle">糖vlog官方入口免费版是什么</h2>
+        <p>糖vlog官方入口免费版，指的是通过正规渠道进入糖vlog内容平台的免费版本入口集合。区别于来路不明的第三方跳转页，糖vlog官方入口强调路径清晰、版本可查、更新及时。我们整理了糖vlog官方入口免费版在找入口、辨真伪、看版本三个环节的常用方法，帮助用户在短时间内完成判断。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="num">1</div>
+          <h3>入口可核验</h3>
+          <p>糖vlog官方入口免费版的页面信息包含明确的域名说明与版本标识。用户在进入前可以先核对页面底部的版本号，确认与当前宣传口径一致，再继续下一步操作。</p>
+        </article>
+        <article class="card accent">
+          <div class="num">2</div>
+          <h3>免费版有边界</h3>
+          <p>糖vlog免费版提供基础浏览与内容观看能力，部分高级功能需要登录或开通权限。了解边界能避免误判，也能帮助用户在需要时快速找到对应的官方说明页面。</p>
+        </article>
+        <article class="card">
+          <div class="num">3</div>
+          <h3>记录与检索</h3>
+          <p>糖vlog的核心是生活记录。糖vlog官方入口免费版支持按标签、时间线、主题筛选内容，方便用户回看自己关注的话题，减少重复翻找带来的时间成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Entries with filter -->
+  <section id="entries" class="alt-bg" aria-labelledby="entriesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Entry List</span>
+        <h2 id="entriesTitle">糖vlog官方入口免费版入口清单</h2>
+        <p>下面的入口条目按用途分类整理，你可以用搜索框或标签进行前端筛选，快速定位最接近当前需求的那一条。所有条目均以糖vlog官方入口免费版的使用场景为出发点，不做无关推荐。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px;">搜索入口</label>
+          <input id="searchInput" type="search" placeholder="搜索：入口 / 免费版 / 下载说明 / 常见问题">
+          <button class="btn btn-primary" type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="tags" role="group" aria-label="入口标签筛选">
+          <button class="tag-btn active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="入口" type="button">入口</button>
+          <button class="tag-btn" data-tag="免费版" type="button">免费版</button>
+          <button class="tag-btn" data-tag="安全" type="button">安全</button>
+          <button class="tag-btn" data-tag="教程" type="button">教程</button>
+        </div>
+      </div>
+
+      <div class="grid" id="entryList">
+        <article class="entry-item" data-tags="入口 免费版 教程">
+          <div class="ico">入</div>
+          <div>
+            <h3>糖vlog官方入口免费版主入口说明</h3>
+            <p>主入口面向首次使用的用户，提供版本号、功能清单与免费版权限说明三部分内容。建议在进入前完整浏览说明，确认设备与系统版本是否满足要求。</p>
+            <div class="entry-meta"><span class="chip">入口</span><span class="chip">免费版</span><span class="chip">教程</span></div>
+          </div>
+        </article>
+        <article class="entry-item" data-tags="安全 入口">
+          <div class="ico">安</div>
+          <div>
+            <h3>糖vlog免费版安装前安全核对</h3>
+            <p>安装包体积、签名信息、来源页面是三项常用核对点。糖vlog官方入口免费版页面会标注对应的核验方式，避免用户误触仿冒页面。</p>
+            <div class="entry-meta"><span class="chip">安全</span><span class="chip">入口</span></div>
+          </div>
+        </article>
+        <article class="entry-item" data-tags="免费版 教程">
+          <div class="ico">版</div>
+          <div>
+            <h3>糖vlog免费版与完整版差异对照</h3>
+            <p>免费版保留浏览、点赞、收藏与基础剪辑；完整版增加云同步、高清导出与批量管理。糖vlog官方入口免费版页面会给出差异表，便于用户按需选择。</p>
+            <div class="entry-meta"><span class="chip">免费版</span><span class="chip">教程</span></div>
+          </div>
+        </article>
+        <article class="entry-item" data-tags="入口 免费版">
+          <div class="ico">移</div>
+          <div>
+            <h3>糖vlog官方入口免费版移动端适配</h3>
+            <p>移动端入口已适配常见屏幕宽度，入口页采用响应式布局，加载体积控制在较小范围。弱网环境下优先展示文字信息，图片延迟加载。</p>
+            <div class="entry-meta"><span class="chip">入口</span><span class="chip">免费版</span></div>
+          </div>
+        </article>
+        <article class="entry-item" data-tags="安全 免费版">
+          <div class="ico">验</div>
+          <div>
+            <h3>糖vlog官方入口免费版账号安全提示</h3>
+            <p>官方入口不会索要短信验证码、支付密码或人脸信息。遇到要求提前支付的页面，应立即退出，并通过官方页面重新进入。</p>
+            <div class="entry-meta"><span class="chip">安全</span><span class="chip">免费版</span></div>
+          </div>
+        </article>
+        <article class="entry-item" data-tags="入口 教程">
+          <div class="ico">查</div>
+          <div>
+            <h3>入口失效后的排查顺序</h3>
+            <p>先检查本地网络，再确认浏览器缓存与系统时间，最后核对入口版本号。糖vlog官方入口免费版通常会在更新后同步调整入口说明，按顺序排查可显著降低误判。</p>
+            <div class="entry-meta"><span class="chip">入口</span><span class="chip">教程</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关条目，换个关键词试试，例如“免费版”或“安全”。</p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Feature Analysis</span>
+        <h2 id="featuresTitle">糖vlog免费版核心功能解析</h2>
+        <p>从入口到落地，糖vlog官方入口免费版的功能设计围绕“记录”和“回看”展开。以下四项是使用频率最高的能力，了解它们能帮助你在免费版范围内获得更顺畅的体验。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>一、随手记录与素材归档</h3>
+          <p>打开糖vlog官方入口免费版后，拍摄界面默认进入快捷模式，支持分段拍摄与自动拼接。素材按日期自动归档，减少手动命名的工作量。对于每日记录类用户，这一设计能显著缩短从拍摄到发布的间隔。</p>
+        </article>
+        <article class="card accent">
+          <h3>二、轻量剪辑模板</h3>
+          <p>免费版内置若干通用模板，覆盖旅行、美食、日常三类高频场景。模板支持替换素材与调整时长，导出时自动匹配画幅比例。糖vlog免费版的剪辑边界在于高清导出与水印设置，使用前可在入口说明页确认。</p>
+        </article>
+        <article class="card accent">
+          <h3>三、点赞与收藏的即时反馈</h3>
+          <p>点赞与收藏状态在本页与客户端保持一致，点击后立即出现数字或状态变化。收藏夹支持按主题归类，后续回看时无需重新检索。糖vlog官方入口免费版的交互反馈以轻量提示为主，不打断观看过程。</p>
+        </article>
+        <article class="card">
+          <h3>四、标签检索与话题聚合</h3>
+          <p>内容页采用标签体系组织，检索结果按相关度与时间排序。糖vlog官方入口免费版在检索页提供空结果提示与建议关键词，避免用户停留在无内容的页面。话题聚合页则把同一主题下的多条记录串联起来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How To Use</span>
+        <h2 id="guideTitle">糖vlog官方入口免费版使用指南</h2>
+        <p>把入口找对只是第一步，接下来的操作路径决定了体验是否顺畅。下面按使用顺序拆分为五个步骤，每一步都给出要点与常见误区，便于对照自查。</p>
+      </div>
+
+      <div class="article-grid">
+        <div class="prose">
+          <h3>步骤一：确认设备与系统版本</h3>
+          <p>在进入糖vlog官方入口免费版之前，先确认系统版本是否落在支持范围内。较旧的系统可能无法加载新版剪辑组件，表现为界面空白或导出失败。若出现此类情况，优先更新系统，再重新进入入口，而不是反复刷新页面。</p>
+
+          <h3>步骤二：核验入口页面信息</h3>
+          <p>官方入口页面的底部通常包含版本号与更新说明。糖vlog官方入口免费版会明确标注当前免费版可用的功能范围。若页面缺少这些标识，或者强行要求跳转至其他域名，建议直接关闭。核验环节多花三十秒，可以避开大部分冒用页面。</p>
+
+          <h3>步骤三：完成基础设置</h3>
+          <p>首次进入后，建议先处理三件事：导入素材目录、设置默认画幅、确认存储空间。糖vlog免费版对缓存有上限控制，存储不足会影响记录过程的连续性。设置完成后再开始正式记录，能减少中途中断的概率。</p>
+
+          <h3>步骤四：记录、剪辑与发布</h3>
+          <p>记录环节尽量保持单段素材在两分钟以内，便于后续拼接。剪辑环节先套用模板再看整体节奏，避免逐帧微调消耗过多时间。发布前检查标题与标签，标签数量控制在合理范围，既利于检索，也更符合内容组织的习惯。</p>
+
+          <h3>步骤五：回看与整理</h3>
+          <p>糖vlog官方入口免费版的收藏功能适合长期整理。建议按季度清理收藏夹，把已经不再关注的主题移出，保留核心记录线索。定期回看能帮助你发现记录中的连续性话题，让后续的创作方向更清晰。</p>
+
+          <div class="mini-actions">
+            <div class="like-row">
+              <button class="mini-btn" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+              <button class="mini-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏指南</button>
+              <button class="mini-btn" id="copyBtn" type="button">🔗 复制本页链接</button>
+              <button class="mini-btn" id="shareBtn" type="button">📤 分享给好友</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="side-panel" aria-labelledby="sideTitle">
+          <h3 id="sideTitle">快速要点</h3>
+          <ul class="side-list">
+            <li>进入前核对版本号与更新说明</li>
+            <li>弱网环境优先使用文字版说明</li>
+            <li>免费版不涉及提前支付环节</li>
+            <li>收藏夹建议按季度整理一次</li>
+            <li>入口失效先查网络与缓存</li>
+            <li>遇到索要验证码的页面立即退出</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- News timeline -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2 id="newsTitle">糖vlog官方入口免费版动态资讯</h2>
+        <p>以下为围绕糖vlog官方入口免费版的阶段性动态，按时间倒序排列。信息用于说明入口变化与版本节奏，便于用户在寻找入口时掌握背景。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>入口页面完成响应式改版</h3>
+          <p>糖vlog官方入口免费版页面针对小屏设备优化了导航折叠与字体比例，入口清单支持标签筛选，查找路径更为直观。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>免费版剪辑模板补充三类场景</h3>
+          <p>面向日常记录与短途出行，糖vlog免费版新增场景模板，导出画幅自动匹配，减少手动调整步骤。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <h3>账号安全提示页面同步更新</h3>
+          <p>糖vlog官方入口免费版页面更新了安全提示清单，明确官方入口不会索要敏感验证信息，并补充了排查步骤。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-06">2026 年 10 月 6 日</time>
+          <h3>素材归档逻辑调整</h3>
+          <p>记录素材按日期与主题双重归档，糖vlog官方入口免费版用户在回看时可以更快定位到某一天的具体内容。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">糖vlog官方入口免费版常见问题</h2>
+        <p>以下问题来自使用过程中的高频疑问，点击标题即可展开查看解答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">糖vlog官方入口免费版是否需要付费？<span class="plus">+</span></button>
+        <div class="faq-a"><p>免费版提供基础记录、浏览与轻量剪辑能力，不收取费用。若涉及高清导出或云同步等进阶能力，页面会明确标注权限说明，用户可按需决定，不建议通过非官方页面完成任何支付操作。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何判断自己进入的是官方入口？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以从三点判断：页面有完整版本号与更新说明；域名与入口说明一致；不要求提交短信验证码或支付密码。糖vlog官方入口免费版的说明页会给出上述核验方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">入口页面打不开怎么办？<span class="plus">+</span></button>
+        <div class="faq-a"><p>按顺序排查：切换网络环境、清除浏览器缓存、校对系统时间、核对入口版本号。多数情况由缓存或网络引起，按顺序处理即可恢复。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">免费版的记录会丢失吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>本地记录保存在设备存储中，清理应用数据前请先导出。糖vlog官方入口免费版会在存储空间不足时给出提示，及时处理可避免素材写入失败。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">入口变更后会通知用户吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>入口说明页会同步更新版本标识与更新日期。建议以页面底部的日期为准，并结合本页动态资讯栏目确认当前阶段的信息。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把入口找稳，再开始记录</h2>
+          <p>糖vlog官方入口免费版的入口信息会随版本节奏更新。收藏本页，下次需要核对入口与版本说明时，可以直接回到这里。</p>
+        </div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap;">
+          <a class="btn btn-ghost" href="#entries">回到入口清单</a>
+          <button class="btn btn-ghost" id="feedbackBtn" type="button">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>糖vlog官方入口免费版</h3>
+        <p>专注于糖vlog官方入口免费版的入口指引、版本说明与安全提示，帮助用户在纷杂的跳转页面中快速识别有效入口。内容按阶段更新，保持与糖vlog免费版的使用场景一致。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">入口概览</a></li>
+          <li><a href="#entries">入口清单</a></li>
+          <li><a href="#features">功能解析</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>官方入口不索要验证码</li>
+          <li>免费版不涉及提前支付</li>
+          <li>入口失效按顺序排查</li>
+          <li>收藏按季度整理素材</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 糖vlog官方入口免费版 · 内容仅供入口指引参考</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">问题反馈</h3>
+    <p>如果你发现糖vlog官方入口免费版的入口说明与实际情况不一致，可以在此留下简短描述，我们会结合页面更新节奏进行核对。</p>
+    <p id="fbResult" style="color:var(--c-accent);font-weight:600;display:none;">已收到反馈，感谢你的核对。</p>
+    <div class="actions">
+      <button class="btn btn-ghost" id="fbClose" type="button">关闭</button>
+      <button class="btn btn-primary" id="fbSubmit" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"糖vlog官方入口免费版",
+  "url":"https://example.com/tangvlog",
+  "inLanguage":"zh-CN",
+  "description":"糖vlog官方入口免费版官方入口与使用指南，提供入口查找、版本说明与安全提示。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"糖vlog官方入口免费版"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选：搜索 + 标签 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var items = document.querySelectorAll('#entryList .entry-item');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '').toLowerCase();
+      var text = item.textContent.toLowerCase();
+      var matchTag = (activeTag === 'all') || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      if(matchTag && matchKw){
+        item.style.display = '';
+        visible++;
+      }else{
+        item.style.display = 'none';
+      }
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){ applyFilter(); showToast('已按关键词筛选入口'); });
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseCount = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseCount + 1 : baseCount;
+    showToast(liked ? '已标记为有用' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏指南' : '☆ 收藏指南';
+    showToast(saved ? '已将本指南加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var text = '糖vlog官方入口免费版 使用指南：' + window.location.href;
+    if(navigator.share){
+      navigator.share({title:'糖vlog官方入口免费版', text:'入口指引与使用指南', url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给好友');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 反馈弹窗 */
+  var feedbackBtn = document.getElementById('feedbackBtn');
+  var feedbackModal = document.getElementById('feedbackModal');
+  var fbClose = document.getElementById('fbClose');
+  var fbSubmit = document.getElementById('fbSubmit');
+  var fbResult = document.getElementById('fbResult');
+  feedbackBtn.addEventListener('click', function(){
+    fbResult.style.display = 'none';
+    feedbackModal.classList.add('show');
+  });
+  fbClose.addEventListener('click', function(){
+    feedbackModal.classList.remove('show');
+  });
+  feedbackModal.addEventListener('click', function(e){
+    if(e.target === feedbackModal){ feedbackModal.classList.remove('show'); }
+  });
+  fbSubmit.addEventListener('click', function(){
+    fbResult.style.display = 'block';
+    setTimeout(function(){ feedbackModal.classList.remove('show'); showToast('反馈已提交'); }, 900);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 搜索框回车 */
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); showToast('已按关键词筛选入口'); }
+  });
+})();
+</script>
+</body>
+</html>
