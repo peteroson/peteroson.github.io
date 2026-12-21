@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给清水文男主开荤_清水文改写指南_网文男主情感线升级</title>
+<meta name="description" content="给清水文男主开荤的完整创作指南：从人设铺垫、情感递进到分寸把控，解析清水文男主情感线写法的逻辑与读者期待。">
+<meta name="keywords" content="给清水文男主开荤,清水文改写,网文男主情感线,男主人物弧光,情感戏分寸">
+<meta name="author" content="松烟笔谈">
+<meta property="og:title" content="给清水文男主开荤_清水文改写指南_网文男主情感线升级">
+<meta property="og:description" content="给清水文男主开荤的完整创作指南：人设铺垫、情感递进、分寸把控与读者心理。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#3b3a8f;
+  --brand-deep:#26255c;
+  --brand-soft:#6c6ad6;
+  --accent:#c2543a;
+  --accent-soft:#f3d9cf;
+  --ink:#1f2030;
+  --ink-2:#454663;
+  --muted:#6d6f8a;
+  --line:#dfe0ee;
+  --bg:#f5f5fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(38,37,92,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.2px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-soft);color:#fff}
+.wrap{width:min(100% - 32px,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,245,251,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-weight:800;font-size:clamp(16px,1.4vw,19px);color:var(--brand-deep);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:15px;font-weight:700;
+}
+.nav-links{display:flex;gap:4px;margin-left:auto;align-items:center}
+.nav-links a{
+  padding:8px 12px;border-radius:9px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:#e8e8f6;color:var(--brand-deep);text-decoration:none}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:var(--card);
+  width:44px;height:40px;border-radius:10px;color:var(--brand-deep);
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:currentColor;margin:4px auto;border-radius:2px}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:10px 16px 16px;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px;border-radius:10px}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#26255c 0%,#3b3a8f 52%,#6c6ad6 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;
+  border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(242,152,120,.55),rgba(242,152,120,0) 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center;
+  padding:clamp(38px,6vw,78px) 0;
+  position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(26px,4.2vw,44px);line-height:1.3;margin:0 0 14px;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd9c6}
+.hero-lead{color:#dcdcf6;max-width:56ch;margin:0 0 24px;font-size:clamp(15px,1.2vw,17px)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 22px;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:#ffd9c6;color:#3a1f14;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:#c7c7ee}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:20px;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;margin-bottom:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card p{margin:0;font-size:.9rem;color:#e2e2fb}
+.hero-card .tagline{font-weight:700;color:#fff;margin-bottom:6px;font-size:1rem}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;gap:26px}
+  .hero-card{order:-1}
+}
+
+/* ---------- sections ---------- */
+section{padding:clamp(40px,6vw,72px) 0}
+.sec-head{max-width:70ch;margin-bottom:30px}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);background:#e7e7f7;padding:4px 12px;border-radius:999px;font-weight:700;
+}
+.sec-head h2{
+  font-size:clamp(21px,2.6vw,30px);line-height:1.35;margin:14px 0 10px;color:var(--brand-deep);
+}
+.sec-head p{margin:0;color:var(--muted)}
+.alt{background:#eef0fa}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{
+  padding:8px 16px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-2);font-size:.88rem;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.search-row input{
+  flex:1 1 240px;padding:11px 16px;border-radius:10px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font:inherit;
+}
+.search-row input:focus{border-color:var(--brand-soft);outline:none;box-shadow:0 0 0 3px rgba(108,106,214,.22)}
+.empty-hint{color:var(--accent);font-size:.9rem;min-height:1.4em}
+
+/* grid cards */
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(268px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6c6ea}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.5;color:var(--brand-deep)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.badge{
+  position:absolute;left:12px;top:12px;background:rgba(38,37,92,.86);color:#fff;
+  font-size:.75rem;padding:4px 10px;border-radius:999px;letter-spacing:.04em;
+}
+.card-foot{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:8px}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+  background:#fbfbff;border-radius:999px;padding:6px 12px;font-size:.82rem;color:var(--ink-2);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.mini-btn:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8a3520;font-weight:700}
+.mini-btn[aria-pressed="true"].like{background:#ffe9e2;border-color:var(--accent);color:#a03a20}
+.spacer{flex:1}
+
+/* article / steps */
+.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 20px;position:relative;transition:box-shadow .22s,transform .22s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--brand-soft);display:block;margin-bottom:6px;
+}
+.step h3{margin:0 0 8px;font-size:1.02rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* quote / two-col */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:start}
+@media (max-width:860px){.two-col{grid-template-columns:1fr}}
+.prose p{margin:0 0 14px;color:var(--ink-2)}
+.prose strong{color:var(--brand-deep)}
+.aside-box{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:var(--radius);padding:20px;
+}
+.aside-box h3{margin:0 0 10px;font-size:1rem;color:var(--brand-deep)}
+.aside-box ul{margin:0;padding-left:18px;color:var(--ink-2);font-size:.9rem}
+.aside-box li{margin-bottom:8px}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:860px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--brand-soft);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:600;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.25rem;color:var(--brand-soft);line-height:1;transition:transform .2s}
+details[open] summary::after{content:"−"}
+details p{margin:12px 0 2px;color:var(--ink-2);font-size:.92rem}
+
+/* timeline */
+.timeline{position:relative;padding-left:26px;display:grid;gap:22px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-24px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #e3e3f7;
+}
+.tl-item h3{margin:0 0 6px;font-size:1rem;color:var(--brand-deep)}
+.tl-item time{font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+.tl-item p{margin:6px 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* cta + footer */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(28px,4.5vw,52px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;
+}
+@media (max-width:820px){.cta{grid-template-columns:1fr}}
+.cta h2{margin:0 0 10px;font-size:clamp(20px,2.4vw,28px)}
+.cta p{margin:0;color:#d6d6f4}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+@media (max-width:820px){.cta-actions{justify-content:flex-start}}
+.site-footer{background:#1b1a3d;color:#b9b9dd;padding:42px 0 26px;margin-top:50px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 12px}
+.site-footer a{color:#c9c9ec}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:8px}
+.foot-note{margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);font-size:.82rem;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+
+/* float */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;display:none;place-items:center;
+  box-shadow:0 8px 22px rgba(38,37,92,.32);z-index:70;font-size:1.05rem;
+}
+.to-top.show{display:grid}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1f2030;color:#fff;padding:11px 20px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(24,24,48,.55);display:none;place-items:center;
+  z-index:95;padding:20px;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:var(--card);border-radius:18px;max-width:460px;width:100%;padding:24px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 10px;color:var(--brand-deep);font-size:1.1rem}
+.modal p{margin:0 0 14px;font-size:.92rem;color:var(--ink-2)}
+.modal label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;
+  margin-bottom:14px;background:#fbfbff;color:var(--ink);
+}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "url":"https://example.com/",
+      "name":"给清水文男主开荤",
+      "description":"围绕清水文男主情感线升级的创作方法与案例解析站点。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://example.com/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"松烟笔谈",
+      "url":"https://example.com/",
+      "description":"专注网文人物弧光与情感线写作研究的创作工坊。"
+    },
+    {
+      "@type":"Article",
+      "headline":"给清水文男主开荤：清水文改写指南与情感线升级方法",
+      "description":"从人设铺垫、情感递进到分寸把控，系统梳理清水文男主情感线写法的逻辑与读者期待。",
+      "inLanguage":"zh-CN",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "author":{"@type":"Person","name":"沈砚清"},
+      "publisher":{"@id":"https://example.com/#org"},
+      "mainEntityOfPage":"https://example.com/"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"给清水文男主开荤是不是意味着必须写露骨描写？",
+          "acceptedAnswer":{"@type":"Answer","text":"不是。所谓开荤，核心是让男主的欲望、在意与选择被读者看见，而不是描写尺度。多数读者真正在意的是情感逻辑是否成立、人物是否一致。"}
+        },
+        {
+          "@type":"Question",
+          "name":"情感线升级后，原有人设会不会崩掉？",
+          "acceptedAnswer":{"@type":"Answer","text":"只要升级被写成人物弧光的延伸而不是突变，人设反而更完整。建议把新出现的欲望锚定在既有价值观上，比如自持者对承诺的郑重、清冷者对失控的恐惧。"}
+        },
+        {
+          "@type":"Question",
+          "name":"清水文改写应该先动情节还是先动人设？",
+          "acceptedAnswer":{"@type":"Answer","text":"先动人设。清水文男主的张力来自克制，改写的第一步是明确他在什么情况下会松动，再据此设计触发事件与递进节奏。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">荤</span>
+      给清水文男主开荤
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#methods">改写方法</a>
+      <a href="#cases">案例拆解</a>
+      <a href="#steps">进阶步骤</a>
+      <a href="#news">观察笔记</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>给清水文男主<em>开荤</em>：让克制的人，终于有了一次破防</h1>
+        <p class="hero-lead">清水文男主的魅力从来不是“什么都不写”，而是“什么都忍着”。所谓开荤，是把他压抑已久的在意、欲望与选择摊到读者眼前，让情感线从符号化的设定变成可被感受的现场。这份指南从人设、节奏、分寸三个层面，帮你在不破坏人物一致性的前提下，完成一次有说服力的情感升级。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#methods">开始学习方法</a>
+          <a class="btn btn-ghost" href="#cases">查看案例拆解</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>27</strong>条可复用节奏点</div>
+          <div><strong>3</strong>层分寸把控模型</div>
+          <div><strong>0</strong>人设崩塌的改写逻辑</div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://picsum.photos/seed/qingshui/800/500" width="800" height="500" alt="书桌上摊开的手写笔记与便签，记录给清水文男主开荤时的人设要点与情感线节奏">
+        <p class="tagline">今日提示：先写“他忍住了”，再写“他为什么没忍住”</p>
+        <p>清水文男主的情感线，胜负不在最后那一幕，而在前面每一次克制的账单都记得清清楚楚。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="methods">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Methods</span>
+        <h2>给清水文男主开荤的四条底层逻辑</h2>
+        <p>先想清楚“为什么是他”，再决定“怎么写”。清水文改写的难点从来不是尺度，而是动机是否站得住。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/method1/800/450" alt="人物弧光草图，标注清水文男主从自持到松动的心理转折点">
+            <span class="badge">人设</span>
+          </figure>
+          <div class="card-body">
+            <h3>把欲望锚定在既有价值观上</h3>
+            <p>清冷型男主不会因为某天气氛好就失控，他会因为“这个人值得我打破原则”。把新出现的欲望挂在他原本最看重的价值上，人物不但不崩，反而更立体。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/method2/800/450" alt="感情线节奏曲线图，显示清水文叙事中的压抑段与释放段分布">
+            <span class="badge">节奏</span>
+          </figure>
+          <div class="card-body">
+            <h3>用“忍住”的账单铺垫“没忍住”</h3>
+            <p>读者要的是延迟满足。前面每一次转身、停顿、把话咽回去，都是成本。开荤那一刻之所以动人，是因为账已经记了太久，读者替他还了利息。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/method3/800/450" alt="读者侧写笔记，列出情感戏中的在意信号与分寸线">
+            <span class="badge">分寸</span>
+          </figure>
+          <div class="card-body">
+            <h3>写“在意”，而不是写尺度</h3>
+            <p>手停在半空、先问对方冷不冷、把伞整个倾向一边——在意是可见的，尺度是不可见的。清水文改写的最优解，往往是用一个具体动作替代一段抽象描写。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/method4/800/450" alt="双人对话场景速写，呈现清水文男主在试探与退让之间的停顿">
+            <span class="badge">对话</span>
+          </figure>
+          <div class="card-body">
+            <h3>让台词先松口，动作再跟上</h3>
+            <p>语言先破防，身体反应随后。男主先说出一句不该说的真话，再慌乱补救，这种次序符合真实心理，也让升级显得自然而非突然。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Cases</span>
+        <h2>清水文男主情感线升级案例库</h2>
+        <p>用标签与关键词筛选你关心的类型。每个案例都标注了可复用的手法与风险提示。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="caseSearch">搜索案例</label>
+        <input id="caseSearch" type="search" placeholder="输入关键词，如：自持、试探、旧伤、校园、豪门" autocomplete="off">
+      </div>
+      <div class="filters" id="filterBar" role="group" aria-label="案例标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="自持" aria-pressed="false">自持</button>
+        <button class="chip" data-tag="试探" aria-pressed="false">试探</button>
+        <button class="chip" data-tag="旧伤" aria-pressed="false">旧伤</button>
+        <button class="chip" data-tag="校园" aria-pressed="false">校园</button>
+        <button class="chip" data-tag="豪门" aria-pressed="false">豪门</button>
+      </div>
+      <p class="empty-hint" id="emptyHint" role="status" aria-live="polite"></p>
+
+      <div class="grid" id="caseGrid">
+        <article class="card" data-tags="自持 豪门" data-text="医生 温屿 自持 克制 豪门 深夜 复诊">
+          <figure>
+            <img src="https://picsum.photos/seed/case1/800/450" alt="清水文男主温屿在深夜诊室记录病历时克制的侧影">
+            <span class="badge">自持型</span>
+          </figure>
+          <div class="card-body">
+            <h3>深夜复诊：把在意藏进一句专业问候</h3>
+            <p>他先问“还疼吗”，然后才意识到用词过于亲近。一次称呼的越界，比任何直白表达都更快暴露心思，也为后续松动留出了回旋余地。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-like aria-pressed="false">♥ <span class="count">128</span></button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="mini-btn share" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="试探 校园" data-text="校园 少年 试探 告白 雨夜 温习">
+          <figure>
+            <img src="https://picsum.photos/seed/case2/800/450" alt="校园清水文男主在雨夜走廊试探性偏头看向同行者的背影">
+            <span class="badge">试探型</span>
+          </figure>
+          <div class="card-body">
+            <h3>雨夜走廊：用一句反问代替告白</h3>
+            <p>“如果我说不是玩笑呢？”招数不新，妙处在于他问完立刻低头找钥匙。试探的紧张感来自台词与身体的错位，读者会自己补全心跳。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-like aria-pressed="false">♥ <span class="count">206</span></button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="mini-btn share" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="旧伤 自持" data-text="旧伤 心理阴影 深夜 长谈 自持 男主">
+          <figure>
+            <img src="https://picsum.photos/seed/case3/800/450" alt="旧伤主题场景，清水文男主在台灯下讲述过往的克制神情">
+            <span class="badge">旧伤型</span>
+          </figure>
+          <div class="card-body">
+            <h3>台灯下的坦白：先示弱，再靠近</h3>
+            <p>他讲完旧事，说“所以我不太会好好对一个人”。示弱是最高级的示好，也让接下来的亲密关系获得读者谅解：他不是冷淡，是不敢。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-like aria-pressed="false">♥ <span class="count">174</span></button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="mini-btn share" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="试探 豪门" data-text="豪门 宴会 试探 试探性 靠近 舞会">
+          <figure>
+            <img src="https://picsum.photos/seed/case4/800/450" alt="宴会厅灯光下，豪门清水文男主抬手替对方整理袖扣的细节">
+            <span class="badge">试探型</span>
+          </figure>
+          <div class="card-body">
+            <h3>宴会袖扣：一个多余动作完成失控</h3>
+            <p>他本不必替她整理袖扣。正是这个“多余”的动作，暴露了全部在意。清水文升级的关键，往往就是把不该发生的小动作写进去。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-like aria-pressed="false">♥ <span class="count">96</span></button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="mini-btn share" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自持 校园" data-text="校园 学长 自持 借书 克制 走廊">
+          <figure>
+            <img src="https://picsum.photos/seed/case5/800/450" alt="图书馆书架间，校园清水文男主递书时刻意避开目光">
+            <span class="badge">自持型</span>
+          </figure>
+          <div class="card-body">
+            <h3>书架之间：用回避目光表达心动</h3>
+            <p>视线躲开、手却把备注写满整页。开荤不必靠语言，一个信息不对称的细节就能让读者确认：他早就动心了，只是不肯承认。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-like aria-pressed="false">♥ <span class="count">151</span></button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="mini-btn share" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="旧伤 豪门" data-text="旧伤 豪门 家庭 责任 疲惫 深夜">
+          <figure>
+            <img src="https://picsum.photos/seed/case6/800/450" alt="深夜窗前，豪门清水文男主捏着电话、背影疲惫">
+            <span class="badge">旧伤型</span>
+          </figure>
+          <div class="card-body">
+            <h3>窗前电话：责任与柔软的对撞</h3>
+            <p>他挂掉家里电话后只说了一句“今天有点累”。允许男主疲惫，是让他开始需要别人的第一步，也是情感线由单向倾斜转向双向的转折。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" data-like aria-pressed="false">♥ <span class="count">83</span></button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="mini-btn share" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Workflow</span>
+        <h2>清水文改写六步走：从诊断到定稿</h2>
+        <p>不要一上手就写亲密桥段。按这个顺序推进，改造效率最高，也不容易把人设写散。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>诊断克制来源</h3>
+          <p>问清楚：他为什么端着？是家规、职业身份、旧伤，还是自尊？来源不同，松动的触发点完全不同。</p>
+        </div>
+        <div class="step">
+          <h3>建立在意清单</h3>
+          <p>列三到五个不涉及身体的具体行为：记住对方怕冷、替对方挡酒、把车停在能看见路口的位置。这些才是升级后会被读者回味的伏笔。</p>
+        </div>
+        <div class="step">
+          <h3>设计一次失败克制</h3>
+          <p>第一次破防必须轻，最好是言语层面。让他在没有严重后果的情况下说漏一句真话，读者便会集中注意力等待下一次。</p>
+        </div>
+        <div class="step">
+          <h3>放大不对称信息</h3>
+          <p>让读者比对方多知道一点，或者比对方少知道一点。信息差制造的紧张，往往比直接描写更能让人心里发紧。</p>
+        </div>
+        <div class="step">
+          <h3>安排一次被迫静止</h3>
+          <p>停电、暴雨、末班车错过，这类情境不给退路，也不强迫推进。人物的选择才第一次真正暴露。</p>
+        </div>
+        <div class="step">
+          <h3>写好余韵与代价</h3>
+          <p>升级之后他要付出什么？第二天早晨的回避、写了一半又删掉的短信，都是让开荤不显轻浮的必要环节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Notes</span>
+        <h2>创作观察笔记</h2>
+        <p>关于清水文男主情感线的持续记录，从读者反馈到平台趋势，供长篇连载者参考。</p>
+      </div>
+      <div class="two-col">
+        <div class="timeline">
+          <article class="tl-item">
+            <time datetime="2026-11-18">2026年11月18日</time>
+            <h3>“延迟满足”仍是读者最在意的关键词</h3>
+            <p>一次小范围读者调研显示，超过六成受访者认为，清水文男主情感线升级前的铺垫段落是他们最愿意回看的章节。这说明给清水文男主开荤时，真正被反复消费的是克制本身，而不是越界的那一刻。</p>
+          </article>
+          <article class="tl-item">
+            <time datetime="2026-11-05">2026年11月5日</time>
+            <h3>从“冷”到“热”，中间必须有一层“笨”</h3>
+            <p>直接由高冷转向深情，常被读者判定为人设不一致。更稳妥的做法是加入一层“笨拙”：他开始说错话、做多余的事、记不住自己立过的规矩。笨拙是自持者松动的证据。</p>
+          </article>
+          <article class="tl-item">
+            <time datetime="2026-10-22">2026年10月22日</time>
+            <h3>配角的作用是给男主做台阶</h3>
+            <p>好友的一句调侃、助理的一次误判，都能让男主被动暴露心思。借他人之口点破，比自述更可信，也给作者留下进退空间。</p>
+          </article>
+          <article class="tl-item">
+            <time datetime="2026-10-09">2026年10月9日</time>
+            <h3>小心“突然开窍”的陷阱</h3>
+            <p>最容易被诟病的写法，是男主在某章末尾毫无预兆地情感爆发。哪怕读者喜欢这种爽感，后续也需要补一段回溯，说明触发点其实早埋在某个不起眼的细节里。</p>
+          </article>
+        </div>
+        <aside class="aside-box">
+          <h3>三条风险提示</h3>
+          <ul>
+            <li><strong>动机断线：</strong>升级的诱因必须能在前文找到出处，否则读者会判定为作者推动。</li>
+            <li><strong>性格稀释：</strong>松动不等于换人。他仍是那个谨慎的人，只是对某一个人格外不设防。</li>
+            <li><strong>节奏塌陷：</strong>开荤之后要有新矛盾接住，否则情感线容易失去张力。</li>
+          </ul>
+          <p style="margin:16px 0 0;font-size:.86rem;color:var(--muted)">以上笔记整理自长篇连载写作复盘，供同好讨论。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>关于给清水文男主开荤的常见问答</h2>
+        <p>点击展开查看，内容涉及尺度、人设一致性与连载节奏。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>给清水文男主开荤是不是意味着必须写露骨描写？</summary>
+          <p>不是。所谓开荤，核心是让男主的欲望、在意与选择被读者看见，而不是靠尺度取胜。多数读者真正在意的是情感逻辑是否成立、人物是否前后一致。一个把伞倾向对方的动作，可能比一整页描写更有分量。</p>
+        </details>
+        <details>
+          <summary>情感线升级后，原有人设会不会崩掉？</summary>
+          <p>只要升级被写成人物弧光的延伸而不是突变，人设反而更完整。建议把新出现的欲望锚定在既有价值观上：自持者看重承诺，清冷者害怕失控，占有欲强的人更怕失去。动机一致，人物就不会散。</p>
+        </details>
+        <details>
+          <summary>清水文改写应该先动情节还是先动人设？</summary>
+          <p>先动人设。清水文男主的张力来自克制，改写的第一步是明确他在什么情况下会松动，再据此设计触发事件与递进节奏。情节是结果，人设才是开关。</p>
+        </details>
+        <details>
+          <summary>读者会不会觉得男主“变油腻”？</summary>
+          <p>通常发生在三层原因：一是台词越过了他的身份，二是动作先于情绪，三是升级后缺少代价。把他说错话的慌乱、事后的回避写出来，油腻感会明显下降。</p>
+        </details>
+        <details>
+          <summary>连载中如何控制升级的节奏？</summary>
+          <p>把完整的情感升级拆成三段：语言破防、身体靠近、关系确认。三段之间各留一段日常戏做缓冲，让读者有时间重新认识这个已经开始动摇的男主。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的改稿需求留给我们</h2>
+          <p>如果你正卡在“他该不该说出口”的那一章，可以先提交一份人物小传，我们会按上面六步流程给出改写建议。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openModal">提交投稿入口</button>
+          <button class="btn btn-ghost" id="openTip">获取分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>给清水文男主开荤</h3>
+        <p style="margin:0;font-size:.9rem;color:#b9b9dd">专注清水文改写、网文男主情感线与人物弧光的创作研究站点。所有方法来自长篇连载复盘，欢迎同行交流。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#methods">改写方法</a></li>
+          <li><a href="#cases">案例拆解</a></li>
+          <li><a href="#steps">进阶步骤</a></li>
+          <li><a href="#news">观察笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>清水文男主情感线</li>
+          <li>男主人物弧光</li>
+          <li>情感戏分寸把控</li>
+          <li>网文节奏设计</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 松烟笔谈 · 给清水文男主开荤创作研究</span>
+      <span>内容仅供写作研究参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>留下你的男主小传与卡点章节简述，我们会按“诊断—铺垫—破防—余韵”的顺序给出改写思路。</p>
+    <form id="postForm">
+      <label for="mName">笔名</label>
+      <input id="mName" type="text" placeholder="例如：三月雨" required>
+      <label for="mIdea">卡点描述</label>
+      <textarea id="mIdea" rows="4" placeholder="例如：男主自持设定，写到雨中同车，不知道如何自然破防" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="mini-btn" id="closeModal">取消</button>
+        <button type="submit" class="btn btn-primary" style="padding:9px 18px">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(links.querySelectorAll('a'), function(a){a.removeAttribute('aria-current');});
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  // 提示条
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选 + 搜索过滤
+  var grid = document.getElementById('caseGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var search = document.getElementById('caseSearch');
+  var hint = document.getElementById('emptyHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOK = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var qOK = !q || text.toLowerCase().indexOf(q) > -1;
+      var show = tagOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = visible === 0 ? '没有匹配的案例，试试换一个关键词或标签。' : '';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // 点赞、收藏、复制
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var on = likeBtn.getAttribute('aria-pressed') !== 'true';
+      var count = likeBtn.querySelector('.count');
+      var n = parseInt(count.textContent, 10);
+      count.textContent = on ? n + 1 : n - 1;
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      likeBtn.classList.toggle('on', on);
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav');
+    if(favBtn){
+      var favOn = favBtn.getAttribute('aria-pressed') !== 'true';
+      favBtn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+      favBtn.classList.toggle('on', favOn);
+      favBtn.textContent = favOn ? '★ 已收藏' : '☆ 收藏';
+      showToast(favOn ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var url = location.href.split('#')[0] + '#cases';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('案例链接已复制'); }, function(){ showToast('复制失败，请手动复制地址'); });
+      } else {
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 弹窗
+  var backdrop = document.getElementById('modalBackdrop');
+  var openBtn = document.getElementById('openModal');
+  var closeBtn = document.getElementById('closeModal');
+  var form = document.getElementById('postForm');
+  function openModal(){
+    backdrop.classList.add('open');
+    backdrop.setAttribute('aria-hidden','false');
+    document.getElementById('mName').focus();
+  }
+  function closeModal(){
+    backdrop.classList.remove('open');
+    backdrop.setAttribute('aria-hidden','true');
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){ if(e.target === backdrop) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    form.reset();
+    showToast('收到投稿，我们将尽快回复');
+  });
+
+  // 分享提示
+  document.getElementById('openTip').addEventListener('click', function(){
+    showToast('分享提示：复制本页地址，或使用浏览器菜单分享给写作伙伴');
+  });
+})();
+</script>
+</body>
+</html>
