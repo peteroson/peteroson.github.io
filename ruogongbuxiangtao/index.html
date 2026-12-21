@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>弱攻不想逃离炸精牧场_弱攻设定解析_炸精牧场角色志</title>
+<meta name="description" content="弱攻不想逃离炸精牧场，品牌官网集中呈现弱攻人物设定、炸精牧场世界观、角色档案与同人互动企划，带你读懂温柔而坚定的人物成长脉络。">
+<meta name="keywords" content="弱攻不想逃离炸精牧场,弱攻设定,炸精牧场,角色档案,世界观">
+<link rel="canonical" href="https://www.zajingmuchang.example/">
+<meta property="og:title" content="弱攻不想逃离炸精牧场">
+<meta property="og:description" content="弱攻不想逃离炸精牧场，介绍弱攻设定解析与炸精牧场角色志。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3b2f6b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4b3a86;
+  --brand-2:#7a5cc4;
+  --brand-3:#c9b6f5;
+  --accent:#e0a53a;
+  --ink:#221c33;
+  --ink-2:#4c4462;
+  --line:#e0dbf0;
+  --bg:#f7f5fd;
+  --bg-2:#ffffff;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(46,32,92,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.3;font-weight:700;letter-spacing:.2px;}
+h1{font-size:clamp(1.8rem,4.6vw,3.1rem);margin:.2em 0 .4em;}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);margin:0 0 .6em;}
+h3{font-size:clamp(1.05rem,2vw,1.28rem);margin:0 0 .4em;}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;
+  color:var(--brand-2);background:#efeafd;border-radius:999px;
+  padding:.3em 1em;margin-bottom:1em;text-transform:uppercase;
+}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,245,253,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.12rem;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0;}
+.nav-links a{
+  display:block;padding:.45rem .78rem;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;white-space:nowrap;
+}
+.nav-links a:hover,.nav-links a:focus{background:#ece6fb;color:var(--brand);text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:none;
+  border-radius:12px;padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 82% -12%, #ded2fb 0%, rgba(222,210,251,0) 62%),
+    linear-gradient(160deg,#f7f5fd 0%,#eee8fb 100%);
+  padding:clamp(2.2rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.16rem);color:var(--ink-2);max-width:60ch;}
+.hero-figure{position:relative;}
+.hero-figure img{box-shadow:var(--shadow);border-radius:22px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--ink-2);margin-top:.6rem;
+}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .9rem;font-size:.85rem;color:var(--ink-2);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(75,58,134,.28);}
+.btn-primary:hover,.btn-primary:focus{background:#3d2f73;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-3);}
+.btn-ghost:hover,.btn-ghost:focus{background:#efeafd;transform:translateY(-2px);text-decoration:none;}
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-alt{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:72ch;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-2);}
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{border-color:var(--brand-3);transform:translateY(-4px);box-shadow:var(--shadow);}
+.card h3{color:var(--brand);}
+.card p{color:var(--ink-2);font-size:.96rem;margin-bottom:.6rem;}
+.card .tagline{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:.5rem;}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--brand-3);background:#fff;color:var(--brand);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.9rem;cursor:pointer;
+  transition:background .18s ease,color .18s ease,transform .18s ease;font-family:inherit;
+}
+.chip:hover{transform:translateY(-2px);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  font-family:inherit;font-size:.92rem;padding:.5rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);min-width:0;width:14rem;
+}
+.search-box input::placeholder{color:#9c93b8;}
+.filter-hint{font-size:.88rem;color:var(--ink-2);margin:-.4rem 0 1.2rem;}
+.role-list{list-style:none;padding:0;margin:0;}
+.role-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.25rem;margin-bottom:.9rem;
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.role-item:hover{border-color:var(--brand-3);box-shadow:var(--shadow);}
+.role-item h3{margin:0 0 .25rem;font-size:1.06rem;}
+.role-item p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.role-meta{font-size:.82rem;color:var(--brand-2);font-weight:600;}
+.role-actions{display:flex;gap:.5rem;align-items:center;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.84rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:background .18s,color .18s,border-color .18s;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);}
+.icon-btn.liked{background:#fde8ef;border-color:#f3b6cb;color:#c02f63;}
+.icon-btn.saved{background:#e7f5ee;border-color:#a9dcc4;color:var(--ok);}
+.empty-tip{
+  display:none;background:#fff4e2;border:1px dashed var(--accent);
+  border-radius:var(--radius);padding:1.2rem;color:#7a5518;font-size:.94rem;
+}
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .2rem;font-size:1.02rem;}
+.timeline time{font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em;}
+.timeline p{font-size:.94rem;color:var(--ink-2);margin:.3rem 0 0;}
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.95rem 1.2rem;margin-bottom:.75rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-3);box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"+";color:var(--brand-2);font-weight:700;font-size:1.2rem;flex:0 0 auto;
+}
+.faq details[open] summary::after{content:"−";}
+.faq details p{margin:.7rem 0 0;font-size:.94rem;color:var(--ink-2);}
+/* table */
+.table-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#f1ecfd;color:var(--brand);font-weight:700;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#faf8ff;}
+/* quotes */
+.quote-card{
+  background:linear-gradient(150deg,#4b3a86,#6a4fb5);color:#fff;border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.quote-card h3{color:#fff;}
+.quote-card p{color:#e8e0ff;font-size:.96rem;}
+.quote-card .quote-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.quote-card .icon-btn{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff;}
+.quote-card .icon-btn:hover{background:rgba(255,255,255,.26);color:#fff;}
+/* footer */
+.site-footer{
+  background:#2a2142;color:#cfc7e6;padding:2.6rem 0 1.6rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#d9d0f5;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.92rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#2a2142;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(34,28,51,.55);z-index:90;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal.show{display:grid;}
+.modal-panel{
+  background:#fff;border-radius:20px;padding:1.6rem;max-width:32rem;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-panel h3{margin-top:0;color:var(--brand);}
+.modal-close{
+  float:right;border:none;background:#f1ecfd;color:var(--brand);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal-panel p{font-size:.94rem;color:var(--ink-2);}
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .g3,.g2{grid-template-columns:1fr;}
+  .nav-toggle{display:block;}
+  .nav-links{
+    display:none;flex-direction:column;width:100%;gap:.3rem;
+    padding:.6rem 0 .9rem;border-top:1px solid var(--line);margin-top:.6rem;
+  }
+  .nav-links.open{display:flex;}
+  .nav-bar{flex-wrap:wrap;}
+  .role-item{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .to-top{right:.8rem;bottom:.8rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="弱攻不想逃离炸精牧场 首页">
+      <span class="logo-mark" aria-hidden="true">弱</span>弱攻不想逃离炸精牧场
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#roles">角色档案</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#craft">创作法则</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Weak Top · 角色志</span>
+        <h1 id="heroTitle">弱攻不想逃离炸精牧场</h1>
+        <p class="lead">在炸精牧场这片被紫雾与格栅灯笼罩的牧区里，弱攻从不是被推着走的旁观者。他留在这儿，不是因为退无可退，而是因为他终于找到了一处不必靠强硬姿态也能站得稳的地方。这个官网记录弱攻的人物弧度、牧场设定、角色关系与创作法则，陪你重新理解“弱”与“攻”之间的张力。</p>
+        <ul class="hero-tags">
+          <li>弱攻人设解析</li>
+          <li>炸精牧场世界观</li>
+          <li>角色双向关系</li>
+          <li>同人创作参考</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#roles">浏览角色档案</a>
+          <a class="btn btn-ghost" href="#world">了解牧场设定</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1100&q=70" alt="炸精牧场清晨的紫色雾气压在木栅栏与草坡之上，弱攻人物站在围栏边远望" loading="eager" width="1100" height="825">
+        <figcaption>炸精牧场北坡清晨，牲畜栏外的紫雾与第一班巡场灯。画面为牧场场景意象。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" class="section-alt" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">01 / 品牌故事</span>
+        <h2 id="storyTitle">为什么弱攻不想逃离炸精牧场</h2>
+        <p>“不想逃离”是这个品牌最重要的四个字。弱攻不想逃离炸精牧场，不是因为外面没有路，而是因为这里的规则允许他慢慢地来。炸精牧场接受慢热、接受沉默、接受先行退一步的人，也接受在关键时刻仍然伸出手的人。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">起点</span>
+          <h3>被误读的性格</h3>
+          <p>弱攻的外形与语速都偏温和，第一眼常被当成需要被保护的那一方。然而在炸精牧场的巡栏、清点、夜守流程里，他一次次出现在最需要有人留下的位置。所谓“弱”，更多是表达方式的克制，而不是判断力的缺席。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">转折</span>
+          <h3>一次没有离开的夜班</h3>
+          <p>那晚风把牧场的灯阵吹得摇晃，别的值守者陆续撤到内院，只有弱攻抱着记录夹留在闸口。后来这段经历成为炸精牧场角色志里被反复引用的“留场时刻”，也奠定了整个人物的核心：他不想逃离炸精牧场。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">现在</span>
+          <h3>把温和变成结构</h3>
+          <p>如今弱攻负责牧场里最琐碎也最关键的交接流程：栏位编号、草料批次、夜巡记录。他把温和变成了一套可被信任的结构，让炸精牧场里的每一段关系都不必靠强势来维系。</p>
+        </article>
+      </div>
+      <div class="stats" aria-label="品牌数据概览">
+        <div class="stat"><strong>4</strong><span>核心角色档案</span></div>
+        <div class="stat"><strong>12</strong><span>世界观设定条目</span></div>
+        <div class="stat"><strong>6</strong><span>关键时间线节点</span></div>
+        <div class="stat"><strong>9</strong><span>创作法则说明</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 世界观 -->
+  <section id="world" aria-labelledby="worldTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">02 / 世界观</span>
+        <h2 id="worldTitle">炸精牧场是什么样的地方</h2>
+        <p>炸精牧场是一处建在高原缓坡上的混合牧区，围栏把草场切成尺度不同的地块，格栅灯沿主路排开，夜里亮起时像一排被压低的光。这里的气候冷、节奏慢，人际关系的浓度却出奇地高，因为所有人都要在有限的场地里学会长期共处。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <h3>牧场地理与日常运转</h3>
+          <p>炸精牧场分成北坡、闸口与外院三块。北坡负责放养，草色在入秋之后转成一种沉静的墨绿；闸口是所有人流与货流的必经之处，也是弱攻停留时间最长的区域；外院则是值守者休息与记录整理的地方。三块区域之间没有围墙，只靠灯阵与栅栏划分，这让炸精牧场的秩序带有一种松而不散的质地。</p>
+          <p>每天清晨六点，第一班巡场开始；午后清点草料批次；入夜后开启格栅灯，夜里每两小时做一次记录。这套流程并不复杂，却要求值守者长期稳定地出现。弱攻在这套流程里找到一种踏实，这也是他不想逃离炸精牧场最直接的理由。</p>
+        </div>
+        <figure style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" alt="炸精牧场主路与沿路栅栏，格栅灯在黄昏时排成一列" loading="lazy" width="900" height="600">
+          <figcaption>炸精牧场主路与灯阵，黄昏时段光线开始转紫。</figcaption>
+        </figure>
+      </div>
+      <div class="grid g3" style="margin-top:1.4rem;">
+        <article class="card">
+          <h3>格栅灯阵</h3>
+          <p>灯阵是炸精牧场的视觉中心。它的光是暖的，但罩在紫色暮光里会显出偏冷的边缘，像一层被拖延的白昼。弱攻习惯在灯刚亮起时把当日记录写到最后一行。</p>
+        </article>
+        <article class="card">
+          <h3>闸口交接</h3>
+          <p>闸口是弱攻与其他人交会最多的地方。他知道谁会在几点来，也知道谁在压力大的时候说话会变短。这些细节让弱攻的温和在炸精牧场里具备了实际功能。</p>
+        </article>
+        <article class="card">
+          <h3>草料批次</h3>
+          <p>批次编号是炸精牧场最不起眼的秩序来源。弱攻通过批次判断季节、判断人心松紧，甚至在矛盾发生前就察觉气氛变化，因此常被称作牧场里最稳的那个人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 角色档案 -->
+  <section id="roles" class="section-alt" aria-labelledby="rolesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">03 / 角色档案</span>
+        <h2 id="rolesTitle">炸精牧场角色档案与筛选</h2>
+        <p>下面的档案覆盖弱攻与围绕他展开的核心人物。可以用标签筛选，也可以直接搜索人物名或归属。点击“赞”和“收藏”会即时记录你的反馈，被你标记的条目会保留在当前浏览会话中。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="角色标签筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="弱攻">弱攻</button>
+        <button class="chip" data-filter="值守">值守者</button>
+        <button class="chip" data-filter="关系">关系线</button>
+        <button class="chip" data-filter="反派">压力源</button>
+        <div class="search-box">
+          <input type="search" id="roleSearch" placeholder="搜索角色或关键词" aria-label="搜索角色档案">
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示全部角色档案。</p>
+
+      <ul class="role-list" id="roleList">
+        <li class="role-item" data-tags="弱攻 值守 关系" data-name="弱攻 闸口 记录 慢热">
+          <div>
+            <h3>弱攻</h3>
+            <p>炸精牧场的记录员与夜班值守者。说话慢、动作稳，习惯在冲突爆发前先把流程捋顺。他对栅栏、灯阵与交接记录的熟悉程度超出外来者的想象，而这正是他留在炸精牧场的理由。</p>
+            <span class="role-meta">定位：核心人物 · 标签：弱攻 / 值守 / 关系</span>
+          </div>
+          <div class="role-actions">
+            <button class="icon-btn like-btn" type="button">赞 <span class="like-num">86</span></button>
+            <button class="icon-btn save-btn" type="button">收藏</button>
+          </div>
+        </li>
+        <li class="role-item" data-tags="值守 关系" data-name="祁松 北坡 放养 巡场">
+          <div>
+            <h3>祁松</h3>
+            <p>北坡放养组的负责人，脾气直，判断快。他最初并不理解弱攻为什么总愿意留到最后，后来在一次深夜巡场里改变了看法。祁松是炸精牧场里最先把“弱攻不想逃离炸精牧场”当作性格而非借口的人。</p>
+            <span class="role-meta">定位：北坡负责人 · 标签：值守 / 关系</span>
+          </div>
+          <div class="role-actions">
+            <button class="icon-btn like-btn" type="button">赞 <span class="like-num">54</span></button>
+            <button class="icon-btn save-btn" type="button">收藏</button>
+          </div>
+        </li>
+        <li class="role-item" data-tags="关系 反派" data-name="沈砚 闸口 冲突 压力">
+          <div>
+            <h3>沈砚</h3>
+            <p>负责外院制度对接的调派者，习惯用效率衡量一切。他与弱攻在流程问题上多次正面交锋，是炸精牧场里最明显的压力源。沈砚并非恶人，他只是难以接受有人用温和的方式把秩序守住。</p>
+            <span class="role-meta">定位：制度调派者 · 标签：关系 / 压力源</span>
+          </div>
+          <div class="role-actions">
+            <button class="icon-btn like-btn" type="button">赞 <span class="like-num">41</span></button>
+            <button class="icon-btn save-btn" type="button">收藏</button>
+          </div>
+        </li>
+        <li class="role-item" data-tags="值守 弱攻" data-name="陆迟 灯阵 夜巡 记录">
+          <div>
+            <h3>陆迟</h3>
+            <p>灯阵维护员，话少，手稳。她和弱攻一起值过最冷的几次夜班，两人之间的默契不需要多余解释。陆迟是炸精牧场里少数从不追问弱攻过去的人，也因此得到弱攻最完整的一次坦白。</p>
+            <span class="role-meta">定位：灯阵维护员 · 标签：值守 / 弱攻</span>
+          </div>
+          <div class="role-actions">
+            <button class="icon-btn like-btn" type="button">赞 <span class="like-num">63</span></button>
+            <button class="icon-btn save-btn" type="button">收藏</button>
+          </div>
+        </li>
+        <li class="role-item" data-tags="关系" data-name="程野 外院 草料 新来">
+          <div>
+            <h3>程野</h3>
+            <p>新到炸精牧场的外院见习生，热情、急切、容易把话说满。他起初以为弱攻的克制是软弱，直到看见弱攻在闸口把一场即将升级的争执按了下去。程野是读者进入炸精牧场视角的引路人。</p>
+            <span class="role-meta">定位：外院见习生 · 标签：关系 / 新视角</span>
+          </div>
+          <div class="role-actions">
+            <button class="icon-btn like-btn" type="button">赞 <span class="like-num">37</span></button>
+            <button class="icon-btn save-btn" type="button">收藏</button>
+          </div>
+        </li>
+      </ul>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的角色档案，换一个关键词试试，比如“弱攻”“闸口”“灯阵”。</p>
+
+      <div class="grid g3" style="margin-top:1.6rem;">
+        <article class="quote-card">
+          <h3>可分享语录</h3>
+          <p>“我不是走不了，我只是觉得炸精牧场值得再多待一个夜班。”</p>
+          <div class="quote-actions">
+            <button class="icon-btn" id="copyQuote" type="button">复制链接</button>
+            <button class="icon-btn" id="shareQuote" type="button">分享提示</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>关系张力解析</h3>
+          <p>弱攻与祁松之间是互补，与沈砚之间是拉扯，与陆迟之间是默契，与程野之间是传递。这四组关系共同撑起了炸精牧场的人物骨架，也让“弱攻不想逃离炸精牧场”成为一个可以被反复阅读的命题。</p>
+        </article>
+        <article class="card">
+          <h3>读者反馈入口</h3>
+          <p>如果你对某个角色的设定有不同理解，或者发现档案与正文不一致，可以点下面的按钮提交反馈。我们会把合理的意见记录进下一版角色志。</p>
+          <button class="btn btn-ghost" id="reportBtn" type="button" style="margin-top:auto;align-self:flex-start;">提交反馈</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">04 / 时间线</span>
+        <h2 id="timelineTitle">炸精牧场关键事件时间线</h2>
+        <p>时间线整理了弱攻进入炸精牧场以来最重要的几个节点，它们共同解释了“不想逃离”这四个字如何在一次次选择里被确认。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2025-04">2025 年 4 月</time>
+          <h3>初入闸口</h3>
+          <p>弱攻以临时值守的身份进入炸精牧场，负责最简单的栏位清点。他被安排在最靠外的位置，却被要求处理最琐碎的记录。</p>
+        </li>
+        <li>
+          <time datetime="2025-08">2025 年 8 月</time>
+          <h3>第一次夜班留场</h3>
+          <p>风势突变，灯阵不稳定，其他人撤到内院，弱攻选择留在闸口完成交接。那一晚的记录后来成为炸精牧场整体质感的转折点。</p>
+        </li>
+        <li>
+          <time datetime="2026-01">2026 年 1 月</time>
+          <h3>与沈砚的正面交锋</h3>
+          <p>沈砚提出压缩交接流程以提升效率，弱攻坚持保留夜巡记录。争执持续了三个班次，最后以制度微调收场。</p>
+        </li>
+        <li>
+          <time datetime="2026-05">2026 年 5 月</time>
+          <h3>陆迟的灯阵改造</h3>
+          <p>陆迟提出的灯阵改造方案在弱攻的流程支持下落地，炸精牧场夜间巡场的安全感被大幅提升，两人关系也在此确定。</p>
+        </li>
+        <li>
+          <time datetime="2026-09">2026 年 9 月</time>
+          <h3>程野加入外院</h3>
+          <p>新见习生到来，弱攻第一次以传授者的身份出现。他没有讲大道理，只是把交接记录本递了过去，让炸精牧场的秩序继续传递。</p>
+        </li>
+        <li>
+          <time datetime="2026-12">2026 年 12 月</time>
+          <h3>冬季值守轮换</h3>
+          <p>入冬后牧场进入低负荷运转期，弱攻反而主动申请留在闸口。问他原因，他只说这是一年里最适合安静做事的时候。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 创作法则 -->
+  <section id="craft" class="section-alt" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">05 / 创作法则</span>
+        <h2 id="craftTitle">弱攻人设与炸精牧场的创作法则</h2>
+        <p>为了让“弱攻不想逃离炸精牧场”这条主线在不同作品中保持一致，我们把创作要点整理成表格。它既面向同人作者，也面向希望理解设定逻辑的读者。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption style="text-align:left;padding:.9rem 1rem;color:var(--ink-2);font-size:.9rem;">炸精牧场创作法则一览</caption>
+          <thead>
+            <tr><th scope="col">法则</th><th scope="col">说明</th><th scope="col">常见误区</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>弱是被误读，不是无能</td><td>弱攻的克制来自判断力，他在关键处从不退场。</td><td>把他写成等待被拯救的角色。</td></tr>
+            <tr><td>留场要有具体理由</td><td>每一次不离开，都对应炸精牧场里的一个现实动因。</td><td>用一句“他就是不走”代替动机。</td></tr>
+            <tr><td>关系是双向的</td><td>祁松、沈砚、陆迟、程野都因弱攻的选择发生改变。</td><td>把所有关系写成单向牵制。</td></tr>
+            <tr><td>场景先行</td><td>用栅栏、灯阵、闸口、草料批次等细节支撑情绪。</td><td>只写对白，缺少炸精牧场的物理质感。</td></tr>
+            <tr><td>温度来自秩序</td><td>温和的底色建立在稳定流程之上。</td><td>把温和等同于心软随和。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid g3" style="margin-top:1.6rem;">
+        <article class="card">
+          <h3>人物弧度的写法</h3>
+          <p>弱攻的成长不是变得更强势，而是更愿意在合适的时机把自己的判断说清楚。写作时可以先定一个“留场时刻”，再倒推他为何会做出这个选择。</p>
+        </article>
+        <article class="card">
+          <h3>场景与情绪的对应</h3>
+          <p>闸口适合写犹疑与确认，北坡适合写疏朗与缓和，外院适合写制度与压力。场景选对了，弱攻不想逃离炸精牧场的情绪就会自然浮现。</p>
+        </article>
+        <article class="card">
+          <h3>术语使用建议</h3>
+          <p>建议统一使用“值守”“交接”“批次”“灯阵”等词汇，保持炸精牧场设定的一致性，也方便读者建立清晰的场景记忆。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">06 / 常见问答</span>
+        <h2 id="faqTitle">关于弱攻与炸精牧场的常见问题</h2>
+        <p>以下是读者问得最多的几个问题，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“弱攻不想逃离炸精牧场”到底指什么？</summary>
+          <p>它说的是弱攻在一处看似偏远、节奏缓慢的牧区里找到自我位置的过程。逃离需要理由，留下同样需要理由，而炸精牧场恰好提供了后者：一个允许他用温和方式承担责任的环境。</p>
+        </details>
+        <details>
+          <summary>为什么把弱攻的“弱”放在前面？</summary>
+          <p>“弱攻”强调的是表达方式而非能力水平。在炸精牧场里，弱攻不靠音量或压制取得信任，而是靠准确判断与稳定出现。这种张力正是这个设定的核心看点。</p>
+        </details>
+        <details>
+          <summary>炸精牧场是真实存在的地方吗？</summary>
+          <p>炸精牧场是一个品牌化的虚构场域，灵感来自高原牧区的栅栏、灯阵与值守方式。页面中的地理与流程描述用于统一世界观，读者无需将其当作现实地点。</p>
+        </details>
+        <details>
+          <summary>这些角色之间是什么关系？</summary>
+          <p>祁松是互补，沈砚是压力与镜像，陆迟是默契与信任，程野是传递与延续。四组关系互相咬合，共同完成弱攻不想逃离炸精牧场的叙事闭环。</p>
+        </details>
+        <details>
+          <summary>可以在二次创作里引用这些设定吗？</summary>
+          <p>欢迎以创作方式延展炸精牧场，只要保留弱攻的温和底色与留场动机，并保持角色关系双向。文中的关键术语建议沿用，方便读者辨认统一世界观。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>弱攻不想逃离炸精牧场</h3>
+        <p style="font-size:.92rem;color:#cfc7e6;">一个围绕弱攻人物设定与炸精牧场世界观展开的品牌官网，记录角色档案、时间线与创作法则。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#world">世界观设定</a></li>
+          <li><a href="#roles">角色档案</a></li>
+          <li><a href="#timeline">关键时间线</a></li>
+          <li><a href="#craft">创作法则</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li>弱攻人设解析</li>
+          <li>炸精牧场世界观</li>
+          <li>闸口值守与交接</li>
+          <li>格栅灯阵夜巡</li>
+          <li>角色双向关系</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 弱攻不想逃离炸精牧场 · 角色志</span>
+      <span>内容为品牌世界观设定，角色与地点均属虚构</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">反馈已提交</h3>
+    <p id="modalBody">感谢你对弱攻不想逃离炸精牧场的关注。我们会把这条反馈整理进下一版角色志。</p>
+    <button class="btn btn-primary" id="modalOk" type="button">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "弱攻不想逃离炸精牧场",
+  "alternateName": "炸精牧场角色志",
+  "url": "https://www.zajingmuchang.example/",
+  "description": "弱攻不想逃离炸精牧场，品牌官网集中呈现弱攻人物设定、炸精牧场世界观、角色档案与同人互动企划。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "炸精牧场角色志",
+    "url": "https://www.zajingmuchang.example/"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.role-item'));
+  var searchInput = document.getElementById('roleSearch');
+  var hint = document.getElementById('filterHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '');
+      var name = (item.getAttribute('data-name') || '').toLowerCase();
+      var text = item.textContent.toLowerCase();
+      var tagOk = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var queryOk = q === '' || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && queryOk;
+      item.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    hint.textContent = (activeFilter === 'all' && q === '')
+      ? '当前显示全部角色档案。'
+      : '当前筛选：' + (activeFilter === 'all' ? '全部标签' : activeFilter) + (q ? '，关键词“' + searchInput.value.trim() + '”' : '') + '，共 ' + visible + ' 条档案。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('liked');
+      numEl.textContent = on ? (n + 1) : (n - 1);
+      showToast(on ? '已为这条角色档案点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏该角色档案' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 / 分享提示 */
+  var copyQuote = document.getElementById('copyQuote');
+  copyQuote.addEventListener('click', function(){
+    var link = window.location.href.split('#')[0] + '#roles';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('链接复制失败，请手动复制地址栏');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+  var shareQuote = document.getElementById('shareQuote');
+  shareQuote.addEventListener('click', function(){
+    var data = { title: '弱攻不想逃离炸精牧场', text: '“我不是走不了，我只是觉得炸精牧场值得再多待一个夜班。”', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('可复制链接后分享给好友，标题：弱攻不想逃离炸精牧场');
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈已提交', '感谢你对弱攻不想逃离炸精牧场的关注。我们会核对角色档案与正文的一致性，并把合理建议记录进下一版角色志。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
